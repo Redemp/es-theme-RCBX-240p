@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <custom.year>1998</custom.year>
+    <custom.type>system</custom.type>
+    <desc>Taito G-Net</desc>
+  </variables>
+</theme>

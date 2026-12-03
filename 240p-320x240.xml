@@ -1,0 +1,995 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- RCBX: native 320x240 240p profile. Loaded last for the compact 240p layout.
+     Safe content: x=16..304, y=12..228. Default: seven larger list rows.
+     Font sizes allow for Batocera's default 1.5x scaling at 240 lines.
+     Larger font settings use fewer rows. Physical 240p validation remains. -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <crtFontScaleSetting>${settings.FontScale}</crtFontScaleSetting>
+    <crtFontScale>1.5</crtFontScale>
+    <crtFontScale if="${crtFontScaleSetting} &gt;= '0' &amp;&amp; ${crtFontScaleSetting} &lt; '4'">${crtFontScaleSetting} * 1.0</crtFontScale>
+    <crtFontScale if="${crtFontScale} &lt;= 0 || ${crtFontScale} &gt;= 4">1.5</crtFontScale>
+    <crtMenuScaleSetting>${settings.MenuFontScale}</crtMenuScaleSetting>
+    <crtMenuScale>1.5</crtMenuScale>
+    <crtMenuScale if="${crtMenuScaleSetting} &gt;= '0' &amp;&amp; ${crtMenuScaleSetting} &lt; '4'">${crtMenuScaleSetting} * 1.0</crtMenuScale>
+    <crtMenuScale if="${crtMenuScale} &lt;= 0 || ${crtMenuScale} &gt;= 4">1.5</crtMenuScale>
+    <crtRows>7</crtRows>
+    <crtRows if="${crtFontScale} &gt; 1.5">6</crtRows>
+    <crtRows if="${crtFontScale} &gt; 1.9">5</crtRows>
+    <crtRows if="${crtFontScale} &gt; 2.2">4</crtRows>
+    <crtRows if="${crtFontScale} &gt; 2.6">3</crtRows>
+    <crtRows if="${crtFontScale} &gt; 3.2">2</crtRows>
+    <crtSelectorHeight>0.675 / ${crtRows}</crtSelectorHeight>
+    <crtListFont>0.05</crtListFont>
+    <crtListFont if="${crtFontScale} &lt; 1.5">0.075 / ${crtFontScale}</crtListFont>
+    <crtHeaderFont>0.075 / ${crtFontScale}</crtHeaderFont>
+    <crtTitleFont>0.075 / ${crtFontScale}</crtTitleFont>
+    <crtSmallFont>0.0625 / ${crtFontScale}</crtSmallFont>
+    <crtHelpFont>0.0626 / ${crtFontScale}</crtHelpFont>
+    <crtMenuHeaderFont>0.0626 / ${crtMenuScale}</crtMenuHeaderFont>
+    <crtMenuBodyFont>0.066666667 / ${crtMenuScale}</crtMenuBodyFont>
+    <crtMenuSmallFont>0.058333333 / ${crtMenuScale}</crtMenuSmallFont>
+    <status240pFont>0.0626 / ${crtFontScale}</status240pFont>
+  </variables>
+  <variables>
+    <crtSystemSmallFont>0.0584 / ${crtFontScale}</crtSystemSmallFont>
+  </variables>
+  <view name="basic,detailed,video,grid,gamecarousel">
+    <!-- Typed stubs also hide built-in defaults in views the original theme omitted. -->
+    <image name="logo,md_image,md_thumbnail,md_marquee" />
+    <text name="logoText,md_name,md_description,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <rating name="md_rating" />
+    <video name="md_video" />
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <image name="md_flag,md_kidgame,md_notkidgame,md_cheevos,md_notcheevos,md_hidden,md_manual,md_nomanual,md_savestate,md_nosavestate" />
+    <control name="logo,logoText,system_name,console-icon,gamecarouselLogo,gamecarouselLogoText,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_rating,lbl_rating,md_releasedate,md_developer,md_publisher,md_genre,md_players,md_lastplayed,md_playcount,md_gametime,md_gametime_custom,md_marquee,md_thumbnail,md_name,md_flag,ghost_flag,md_manual,md_nomanual,ghost_manual,md_savestate,md_nosavestate,ghost_savestate,md_cheevos,md_notcheevos,ghost_cheevos,md_kidgame,md_notkidgame,ghost_kidgame,md_hidden,ghost_hidden,frame,frame2,gridLineLeft,gridLineRight,gridLineUp,gridLineDown,helpInformations,helpFrame,game-list-background,game-list-background-shadow,game-metadata-background-image-base,game-metadata-background-image-extended,game-metadata-background-shadow-base,game-metadata-background-shadow-extended,playtime-logo,none,description,backgroundx">
+      <visible>false</visible>
+    </control>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>000000A0</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <glowSize>0</glowSize>
+      <zIndex>10020</zIndex>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <multiLine>false</multiLine>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHelpFont}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./240p-help-start.svg</iconStart>
+      <iconSelect>./240p-help-select.svg</iconSelect>
+      <iconA>./240p-help-a.svg</iconA>
+      <iconY>./240p-help-y.svg</iconY>
+    </helpsystem>
+  </view>
+  <customView name="library,bigList,bigGrid,boxCarousel,handheldGrid,handheldCoverFlow">
+    <image name="md_flag,md_kidgame,md_notkidgame,md_cheevos,md_notcheevos,md_hidden,md_manual,md_nomanual,md_savestate,md_nosavestate" />
+    <control name="logo,logoText,system_name,console-icon,gamecarouselLogo,gamecarouselLogoText,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_rating,lbl_rating,md_releasedate,md_developer,md_publisher,md_genre,md_players,md_lastplayed,md_playcount,md_gametime,md_gametime_custom,md_marquee,md_thumbnail,md_name,md_flag,ghost_flag,md_manual,md_nomanual,ghost_manual,md_savestate,md_nosavestate,ghost_savestate,md_cheevos,md_notcheevos,ghost_cheevos,md_kidgame,md_notkidgame,ghost_kidgame,md_hidden,ghost_hidden,frame,frame2,gridLineLeft,gridLineRight,gridLineUp,gridLineDown,helpInformations,helpFrame,game-list-background,game-list-background-shadow,game-metadata-background-image-base,game-metadata-background-image-extended,game-metadata-background-shadow-base,game-metadata-background-shadow-extended,playtime-logo,none,description,backgroundx">
+      <visible>false</visible>
+    </control>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>000000A0</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <glowSize>0</glowSize>
+      <zIndex>10020</zIndex>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <multiLine>false</multiLine>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHelpFont}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./240p-help-start.svg</iconStart>
+      <iconSelect>./240p-help-select.svg</iconSelect>
+      <iconA>./240p-help-a.svg</iconA>
+      <iconY>./240p-help-y.svg</iconY>
+    </helpsystem>
+  </customView>
+  <view name="basic">
+    <textlist name="gamelist">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.675</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtListFont}</fontSize>
+      <lines>${crtRows}</lines>
+      <lineSpacing>1</lineSpacing>
+      <selectorHeight>${crtSelectorHeight}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <selectorColor>386C9C</selectorColor>
+      <selectorColorEnd>386C9C</selectorColorEnd>
+      <selectedColor>FFFFFF</selectedColor>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <alignment>left</alignment>
+      <horizontalMargin>0.0125</horizontalMargin>
+      <forceUppercase>false</forceUppercase>
+      <glowSize>0</glowSize>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.175</y>
+      <w>0.9</w>
+      <h>0.675</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <selectorImagePath>none</selectorImagePath>
+    </textlist>
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+  </view>
+  <view name="detailed,video">
+    <textlist name="gamelist">
+      <pos>0.05 0.175</pos>
+      <size>0.525 0.675</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtListFont}</fontSize>
+      <lines>${crtRows}</lines>
+      <lineSpacing>1</lineSpacing>
+      <selectorHeight>${crtSelectorHeight}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <selectorColor>386C9C</selectorColor>
+      <selectorColorEnd>386C9C</selectorColorEnd>
+      <selectedColor>FFFFFF</selectedColor>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <alignment>left</alignment>
+      <horizontalMargin>0.0125</horizontalMargin>
+      <forceUppercase>false</forceUppercase>
+      <glowSize>0</glowSize>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.175</y>
+      <w>0.525</w>
+      <h>0.675</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <selectorImagePath>none</selectorImagePath>
+    </textlist>
+    <image name="md_image">
+      <pos>0.775 0.425</pos>
+      <maxSize>0.35 0.5</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>false</visible>
+      <opacity>1</opacity>
+      <color>FFFFFFFF</color>
+      <reflexion>0 0</reflexion>
+      <roundCorners>0</roundCorners>
+      <default>./240p-no-art.svg</default>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <rotation>0</rotation>
+      <visible ifSubset="mdVideos:no">true</visible>
+    </image>
+    <video name="md_video">
+      <pos>0.775 0.425</pos>
+      <maxSize>0.35 0.5</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <delay>2</delay>
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <snapshotSource>image</snapshotSource>
+      <roundCorners>0</roundCorners>
+      <zIndex>10013</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <rotation>0</rotation>
+      <defaultSnapshot>./240p-no-art.svg</defaultSnapshot>
+      <effect>none</effect>
+      <color>FFFFFFFF</color>
+      <visible ifSubset="mdVideos:no">false</visible>
+    </video>
+    <text name="md_description">
+      <forceUppercase>false</forceUppercase>
+      <pos>0.6 0.7</pos>
+      <size>0.35 0.166666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtSmallFont}</fontSize>
+      <lineSpacing>1.2</lineSpacing>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>10000</autoScrollDelay>
+      <autoScrollSpeed>150</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.6</x>
+      <y>0.7</y>
+      <w>0.35</w>
+      <h>0.166666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <padding>0 2 0 2</padding>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <multiLine>true</multiLine>
+    </text>
+  </view>
+  <view name="grid">
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.575</size>
+      <autoLayout>3 1</autoLayout>
+      <autoLayoutSelectedZoom>1.05</autoLayoutSelectedZoom>
+      <margin>0.025 0.025</margin>
+      <padding>0.0125 0.016666667 0.0125 0.016666667</padding>
+      <imageSource>image</imageSource>
+      <gameImage>./240p-no-art.svg</gameImage>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>horizontal</scrollDirection>
+      <centerSelection>true</centerSelection>
+      <scrollLoop>true</scrollLoop>
+      <scrollbarSize>0</scrollbarSize>
+      <zIndex>10012</zIndex>
+    </imagegrid>
+    <gridtile name="default">
+      <padding>2 2</padding>
+      <backgroundCornerSize>2 2</backgroundCornerSize>
+      <backgroundColor>242424FF</backgroundColor>
+      <backgroundCenterColor>242424FF</backgroundCenterColor>
+      <backgroundEdgeColor>242424FF</backgroundEdgeColor>
+      <selectionMode>full</selectionMode>
+      <imageSizeMode>maxSize</imageSizeMode>
+      <imageColor>FFFFFFFF</imageColor>
+      <reflexion>0 0</reflexion>
+    </gridtile>
+    <gridtile name="selected">
+      <backgroundColor>386C9C</backgroundColor>
+      <backgroundCenterColor>386C9C</backgroundCenterColor>
+      <backgroundEdgeColor>386C9C</backgroundEdgeColor>
+      <imageColor>FFFFFFFF</imageColor>
+    </gridtile>
+    <ninepatch name="gridtile.background:selected">
+      <color>386C9C</color>
+      <animateColor>386C9C</animateColor>
+      <animateColorTime>0</animateColorTime>
+      <scale>1</scale>
+    </ninepatch>
+    <control name="gridtile,gridtile:selected">
+      <visible>false</visible>
+    </control>
+    <text name="md_name">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <glowSize>0</glowSize>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+  </view>
+  <view name="gamecarousel">
+    <image name="gamecarouselLogo">
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <color>FFFFFFFF</color>
+      <default>./240p-no-art.svg</default>
+    </image>
+    <text name="gamecarouselLogoText">
+      <visible>true</visible>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+    </text>
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <gamecarousel name="gamecarousel">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.575</size>
+      <origin>0 0</origin>
+      <type>horizontal</type>
+      <logoSize>0.4 0.666666667</logoSize>
+      <logoScale>1.1</logoScale>
+      <maxLogoCount>3</maxLogoCount>
+      <minLogoOpacity>0.5</minLogoOpacity>
+      <color>00000000</color>
+      <imageSource>image</imageSource>
+      <defaultTransition>instant</defaultTransition>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+    </gamecarousel>
+    <text name="md_name">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <glowSize>0</glowSize>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+  </view>
+  <customView name="library,bigList">
+    <textlist name="gamelist">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.675</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtListFont}</fontSize>
+      <lines>${crtRows}</lines>
+      <lineSpacing>1</lineSpacing>
+      <selectorHeight>${crtSelectorHeight}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <selectorColor>386C9C</selectorColor>
+      <selectorColorEnd>386C9C</selectorColorEnd>
+      <selectedColor>FFFFFF</selectedColor>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <alignment>left</alignment>
+      <horizontalMargin>0.0125</horizontalMargin>
+      <forceUppercase>false</forceUppercase>
+      <glowSize>0</glowSize>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.175</y>
+      <w>0.9</w>
+      <h>0.675</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <selectorImagePath>none</selectorImagePath>
+    </textlist>
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+  </customView>
+  <customView name="bigGrid,handheldGrid">
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.575</size>
+      <autoLayout>3 1</autoLayout>
+      <autoLayoutSelectedZoom>1.05</autoLayoutSelectedZoom>
+      <margin>0.025 0.025</margin>
+      <padding>0.0125 0.016666667 0.0125 0.016666667</padding>
+      <imageSource>image</imageSource>
+      <gameImage>./240p-no-art.svg</gameImage>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>horizontal</scrollDirection>
+      <centerSelection>true</centerSelection>
+      <scrollLoop>true</scrollLoop>
+      <scrollbarSize>0</scrollbarSize>
+      <zIndex>10012</zIndex>
+    </imagegrid>
+    <gridtile name="default">
+      <padding>2 2</padding>
+      <backgroundCornerSize>2 2</backgroundCornerSize>
+      <backgroundColor>242424FF</backgroundColor>
+      <backgroundCenterColor>242424FF</backgroundCenterColor>
+      <backgroundEdgeColor>242424FF</backgroundEdgeColor>
+      <selectionMode>full</selectionMode>
+      <imageSizeMode>maxSize</imageSizeMode>
+      <imageColor>FFFFFFFF</imageColor>
+      <reflexion>0 0</reflexion>
+    </gridtile>
+    <gridtile name="selected">
+      <backgroundColor>386C9C</backgroundColor>
+      <backgroundCenterColor>386C9C</backgroundCenterColor>
+      <backgroundEdgeColor>386C9C</backgroundEdgeColor>
+      <imageColor>FFFFFFFF</imageColor>
+    </gridtile>
+    <ninepatch name="gridtile.background:selected">
+      <color>386C9C</color>
+      <animateColor>386C9C</animateColor>
+      <animateColorTime>0</animateColorTime>
+      <scale>1</scale>
+    </ninepatch>
+    <control name="gridtile,gridtile:selected">
+      <visible>false</visible>
+    </control>
+    <text name="md_name">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <glowSize>0</glowSize>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+  </customView>
+  <customView name="boxCarousel,handheldCoverFlow">
+    <image name="gamecarouselLogo">
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <color>FFFFFFFF</color>
+      <default>./240p-no-art.svg</default>
+    </image>
+    <text name="gamecarouselLogoText">
+      <visible>true</visible>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+    </text>
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <gamecarousel name="gamecarousel">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.575</size>
+      <origin>0 0</origin>
+      <type>horizontal</type>
+      <!-- Custom carousel views scale logoSize against the screen, not the carousel. -->
+      <logoSize>0.36 0.383333333</logoSize>
+      <logoScale>1.1</logoScale>
+      <maxLogoCount>3</maxLogoCount>
+      <minLogoOpacity>0.5</minLogoOpacity>
+      <color>00000000</color>
+      <imageSource>image</imageSource>
+      <defaultTransition>instant</defaultTransition>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+    </gamecarousel>
+    <text name="md_name">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <glowSize>0</glowSize>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+  </customView>
+  <view name="system">
+    <control name="systemInfoEx,systemInfoGrid,gamesicon,countline,illustration,randomVideo,backCarousel,helpInformations,helpFrame,rcbx,username">
+      <visible>false</visible>
+    </control>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000080</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <autoScroll>horizontal</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10020</zIndex>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <multiLine>false</multiLine>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>35</autoScrollSpeed>
+    </text>
+    <text name="logoText">
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <multiLine>false</multiLine>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>80</autoScrollSpeed>
+      <storyboard event="activate" ifSubset="carouselAnime:yes">
+        <animation property="scale" to="1" duration="180" mode="easeOut" />
+        <animation property="opacity" to="1" duration="180" mode="linear" />
+      </storyboard>
+      <storyboard event="activate" ifSubset="carouselAnime:no">
+        <animation property="scale" to="1" duration="1" mode="easeOut" />
+        <animation property="opacity" to="1" duration="1" mode="linear" />
+      </storyboard>
+      <storyboard event="deactivate">
+        <animation property="scale" to="0.87" duration="1" />
+        <animation property="opacity" to="0.45" duration="1" />
+      </storyboard>
+      <storyboard event="scroll">
+        <animation property="scale" to="0.87" duration="1" />
+        <animation property="opacity" to="0.45" duration="1" />
+      </storyboard>
+    </text>
+    <text name="systemInfo">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtSmallFont}</fontSize>
+      <color>FFFFFF</color>
+      <backgroundColor>00000000</backgroundColor>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <glowSize>0</glowSize>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHelpFont}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./240p-help-start.svg</iconStart>
+      <iconSelect>./240p-help-select.svg</iconSelect>
+      <iconA>./240p-help-a.svg</iconA>
+      <iconY>./240p-help-y.svg</iconY>
+    </helpsystem>
+    <image name="logo">
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <storyboard event="activate" ifSubset="carouselAnime:yes">
+        <animation property="scale" to="1" duration="180" mode="easeOut" />
+        <animation property="opacity" to="1" duration="180" mode="linear" />
+      </storyboard>
+      <storyboard event="activate" ifSubset="carouselAnime:no">
+        <animation property="scale" to="1" duration="1" mode="easeOut" />
+        <animation property="opacity" to="1" duration="1" mode="linear" />
+      </storyboard>
+      <storyboard event="deactivate">
+        <animation property="scale" to="0.87" duration="1" />
+        <animation property="opacity" to="0.45" duration="1" />
+      </storyboard>
+      <storyboard event="scroll">
+        <animation property="scale" to="0.87" duration="1" />
+        <animation property="opacity" to="0.45" duration="1" />
+      </storyboard>
+    </image>
+  </view>
+  <view name="system">
+    <carousel name="systemcarousel">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.55</size>
+      <origin>0 0</origin>
+      <type>horizontal</type>
+      <color>00000000</color>
+      <logoSize>0.7 0.35</logoSize>
+      <logoScale>1</logoScale>
+      <logoRotation>0</logoRotation>
+      <maxLogoCount>1</maxLogoCount>
+      <defaultTransition>instant</defaultTransition>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <logoRotationOrigin>0.5 0.5</logoRotationOrigin>
+      <logoAlignment>center</logoAlignment>
+      <logoPos>-1 -1</logoPos>
+      <minLogoOpacity>0.45</minLogoOpacity>
+    </carousel>
+  </view>
+  <view name="screen">
+    <control name="clock,controllerActivity,batteryIndicator,system-indicators,username,cheevosIcon">
+      <visible>false</visible>
+    </control>
+  </view>
+  <view name="menu">
+    <menuText name="menutitle">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <selectedColor>FFFFFF</selectedColor>
+    </menuText>
+    <menuText name="menutext">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuBodyFont}</fontSize>
+      <color>FFFFFF</color>
+      <selectedColor>FFFFFF</selectedColor>
+      <selectorColor>386C9C</selectorColor>
+      <selectorColorEnd>386C9C</selectorColorEnd>
+    </menuText>
+    <menuText name="menufooter">
+      <fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath>
+      <fontSize>${crtMenuSmallFont}</fontSize>
+      <color>D0D0D0</color>
+      <selectedColor>FFFFFF</selectedColor>
+    </menuText>
+    <menuTextSmall name="menutextsmall">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuSmallFont}</fontSize>
+      <color>FFFFFF</color>
+    </menuTextSmall>
+    <menuGroup name="menugroup">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuBodyFont}</fontSize>
+      <lineSpacing>1.2</lineSpacing>
+      <color>D0D0D0</color>
+    </menuGroup>
+    <menuBackground name="menubg">
+      <path>./240p-menu.svg</path>
+      <color>FFFFFFFF</color>
+      <centerColor>FFFFFFFF</centerColor>
+      <cornerSize>16 16</cornerSize>
+    </menuBackground>
+  </view>
+  <view name="system" ifSubset="carousel:bottom">
+    <carousel name="systemcarousel">
+      <type>horizontal</type>
+      <pos>0.05 0.425</pos>
+      <size>0.9 0.3</size>
+      <origin>0 0</origin>
+      <logoSize>0.65 0.25</logoSize>
+      <maxLogoCount>1</maxLogoCount>
+      <logoScale>1</logoScale>
+      <logoRotation>0</logoRotation>
+      <logoRotationOrigin>0.5 0.5</logoRotationOrigin>
+      <logoAlignment>center</logoAlignment>
+      <logoPos>-1 -1</logoPos>
+    </carousel>
+  </view>
+  <view name="system" ifSubset="carousel:vertical">
+    <carousel name="systemcarousel">
+      <type>vertical</type>
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.55</size>
+      <origin>0 0</origin>
+      <logoSize>0.65 0.12</logoSize>
+      <maxLogoCount>3</maxLogoCount>
+      <logoScale>1.15</logoScale>
+      <logoRotation>0</logoRotation>
+      <logoRotationOrigin>0.5 0.5</logoRotationOrigin>
+      <logoAlignment>center</logoAlignment>
+      <logoPos>-1 -1</logoPos>
+      <maxLogoCount ifSubset="carouselVerticalCount:5">5</maxLogoCount>
+      <logoSize ifSubset="carouselVerticalCount:5">0.6 0.085</logoSize>
+    </carousel>
+    <text name="logoText">
+      <fontSize>${crtSmallFont}</fontSize>
+      <fontSize ifSubset="carouselVerticalCount:5">${crtSystemSmallFont}</fontSize>
+    </text>
+  </view>
+  <view name="system" ifSubset="carousel:wheel">
+    <carousel name="systemcarousel">
+      <type>vertical_wheel</type>
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.55</size>
+      <origin>0 0</origin>
+      <logoSize>0.3 0.1</logoSize>
+      <maxLogoCount>5</maxLogoCount>
+      <logoScale>1.15</logoScale>
+      <logoRotation>15</logoRotation>
+      <logoRotationOrigin>-1.5 0.5</logoRotationOrigin>
+      <logoAlignment>center</logoAlignment>
+      <logoPos>-1 -1</logoPos>
+      <logoRotation ifSubset="carouselWheelSpacing:ultraThin">9</logoRotation>
+      <logoRotation ifSubset="carouselWheelSpacing:thin">12</logoRotation>
+      <logoRotation ifSubset="carouselWheelSpacing:medium">15</logoRotation>
+      <logoRotation ifSubset="carouselWheelSpacing:large">18</logoRotation>
+    </carousel>
+    <text name="logoText">
+      <fontSize>${crtSystemSmallFont}</fontSize>
+    </text>
+  </view>
+  <view name="system">
+    <image name="logo">
+      <path>${themePath}/240p-logos/stock/${system.theme}.png</path>
+      <path>${themePath}/240p-logos/stock/${system.theme}.svg</path>
+    </image>
+  </view>
+  <view name="system,basic,detailed,video,grid,gamecarousel">
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${status240pFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10030</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./240p-wifi.svg</path>
+      <networkIcon>./240p-wifi.svg</networkIcon>
+      <color>FFFFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10030</zIndex>
+    </networkIcon>
+  </view>
+  <customView name="library,bigList,bigGrid,boxCarousel,handheldGrid,handheldCoverFlow">
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${status240pFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10030</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./240p-wifi.svg</path>
+      <networkIcon>./240p-wifi.svg</networkIcon>
+      <color>FFFFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10030</zIndex>
+    </networkIcon>
+  </customView>
+</theme>

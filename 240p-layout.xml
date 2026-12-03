@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <crt240pEnabled>0</crt240pEnabled>
+    <crt240pEnabled if="${screen.width} == 320 &amp;&amp; ${screen.height} == 240">1</crt240pEnabled>
+    <crt240pEnabled ifSubset="crt240p:on">1</crt240pEnabled>
+  </variables>
+  <variables>
+    <custom.year>0</custom.year>
+    <custom.type>system</custom.type>
+    <cross.hexa>missing</cross.hexa>
+    <system.releaseYearOrNull>${system.releaseYear} &gt;= '1000' &amp;&amp; ${system.releaseYear} &lt; '3000' ? ${system.releaseYear} : '0'</system.releaseYearOrNull>
+  </variables>
+</theme>

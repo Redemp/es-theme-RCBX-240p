@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <custom.year>1981</custom.year>
+    <custom.type>system</custom.type>
+    <desc>Cassette Vision</desc>
+  </variables>
+</theme>

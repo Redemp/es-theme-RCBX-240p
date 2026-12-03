@@ -1,11 +1,21 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!--RCBX theme for Retrobat / Batocera / Emuelec inspired by recalbox theme.
 by Helmic.-->
 <theme>
 	<formatVersion>7</formatVersion>
+
+  <!-- Explicit selection makes the compact layout available from theme settings. -->
+  <subset name="crt240p" displayName="240p">
+    <include name="auto" displayName="Automatic" />
+    <include name="on" displayName="Enabled" />
+  </subset>
+  <include>./240p-layout.xml</include>
+
 	
 	<!--variable to display region first-->
 	<variables region="eu">	<v.region> </v.region> </variables>
+
+    <!-- Safe defaults for optional assets and unknown years in the native CRT profile. -->
 
 	<!--check if es-theme-HEXA installed-->
 	<include>./../es-theme-HEXA/_inc/cross/check.xml</include>
@@ -25,8 +35,11 @@ by Helmic.-->
 	<include ifNotArch="windows">./../../_rcbxCustom/local/local.xml</include>
 	<include ifNotArch="windows">./../../_rcbxCustom/local/local-${lang}.xml</include>
 
+  <!-- Compact captions retain all original option IDs and choices. -->
+  <include>./240p-settings.xml</include>
+
 	<!--region choice-->
-    <subset name="regionChoice" displayName="${lang.regionChoice}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handHeldGrid,handheldCoverFlow">
+    <subset name="regionChoice" displayName="${menu240p.label1}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handHeldGrid,handheldCoverFlow">
 		<include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
@@ -36,12 +49,12 @@ by Helmic.-->
         <include name="nope" displayName="${lang.nope}"/>
     </subset>
     <subset tinyScreen="true" name="tiny" ifArch="x86,x86_64,windows,rpi4,rpi3,rpi2,rpi1,odroidxu4,odroidc2,odroidc4,tinkerboard,tinkerboard,orangepi_zero2,orangepi_pc,cha,s812,s922x,s905,s905gen3,s912" displayName="${lang.tiny}">
-        <include name="crt" displayName="${lang.crtMode}"/>
+        <include name="crt" displayName="240p"/>
 		<include name="handheld" displayName="${lang.handheldMode}">./_inc/tinyDefaultView.xml</include>
     </subset>
     <subset tinyScreen="true" name="tiny" ifNotArch="x86,x86_64,windows,rpi4,rpi3,rpi2,rpi1,odroidxu4,odroidc2,odroidc4,tinkerboard,tinkerboard,orangepi_zero2,orangepi_pc,cha,s812,s922x,s905,s905gen3,s912" displayName="${lang.tiny}">
 		<include name="handheld" displayName="${lang.handheldMode}">./_inc/tinyDefaultView.xml</include>
-        <include name="crt" displayName="${lang.crtMode}"/>
+        <include name="crt" displayName="240p"/>
     </subset>
 
 	<!--support-->
@@ -51,7 +64,7 @@ by Helmic.-->
 	<include>./SHADERS.xml</include>
 	
 	<!--subsets-->
-    <subset name="music" tinyScreen="false" displayName="${category.music} • ${lang.music}">
+    <subset name="music" tinyScreen="false" displayName="${menu240p.label2}">
         <include name="useRecalboxMusic" displayName="${lang.useRecalboxMusic}">./_inc/useRecalboxMusic.xml</include>
         <include name="useMrBoomMusic" displayName="${lang.useMrBoomMusic}">./_inc/useMrBoomMusic.xml</include>
         <include name="useOldBatoceraMusic" displayName="${lang.useOldBatoceraMusic}">./_inc/useOldBatoceraMusic.xml</include>
@@ -61,7 +74,7 @@ by Helmic.-->
         <include name="useCustomMusic" displayName="${lang.useCustomMusic}">./_inc/useCustomMusic.xml</include>
         <include name="notAllowMusic" displayName="${lang.notAllowMusic}">./_inc/notAllowMusic.xml</include>
 	</subset>
-    <subset name="music" tinyScreen="true" displayName="${category.music} • ${lang.music}">
+    <subset name="music" tinyScreen="true" displayName="${menu240p.label2}">
         <include name="notAllowMusic" ifSubset="tiny:handheld" displayName="${lang.notAllowMusic}">./_inc/notAllowMusic.xml</include>
         <include name="useOldBatoceraMusic" displayName="${lang.useOldBatoceraMusic}">./_inc/useOldBatoceraMusic.xml</include>
         <include name="useRecalboxMusic" displayName="${lang.useRecalboxMusic}">./_inc/useRecalboxMusic.xml</include>
@@ -72,14 +85,14 @@ by Helmic.-->
         <include name="notAllowMusic" ifSubset="tiny:crt" displayName="${lang.notAllowMusic}">./_inc/notAllowMusic.xml</include>
         <include name="useCustomMusic" displayName="${lang.useCustomMusic}">./_inc/useCustomMusic.xml</include>
 	</subset>
-    <subset name="swapBySystem" displayName="${lang.swapBySystem}">
+    <subset name="swapBySystem" displayName="${menu240p.label3}">
         <include name="no" displayName="${lang.no}"/>
 		<include name="yes" displayName="${lang.yes}"/>
 	</subset>
-     <subset name="spacer 02" displayName=" ">
+     <subset name="spacer 02" displayName="${menu240p.label4}">
 		<include name=" "/>
     </subset>
-    <subset name="helpIcons" tinyScreen="false" displayName="${category.interface} • ${lang.helpIcons}">
+    <subset name="helpIcons" tinyScreen="false" displayName="${menu240p.label5}">
         <include name="defaultIcons" displayName="${lang.defaultIcons}"/>
         <include name="xboxIcons" displayName="${lang.xboxIcons}"/>
         <include name="xboxOneIcons" displayName="${lang.xboxOneIcons}"/>
@@ -88,7 +101,7 @@ by Helmic.-->
         <include name="snesIcons" displayName="${lang.snesIcons}"/>
         <include name="snesAltIcons" displayName="${lang.snesAltIcons}"/>
     </subset>
-    <subset name="helpIcons" tinyScreen="true" ifSubset="tiny:crt" displayName="${category.interface} • ${lang.helpIcons}">
+    <subset name="helpIcons" tinyScreen="true" ifSubset="tiny:crt" displayName="${menu240p.label5}">
         <include name="defaultIcons" displayName="${lang.defaultIcons}"/>
         <include name="arcadeIcons" displayName="${lang.arcadeIcons}"/>
         <include name="psxIcons" displayName="${lang.psxIcons}"/>
@@ -97,7 +110,7 @@ by Helmic.-->
         <include name="xboxIcons" displayName="${lang.xboxIcons}"/>
         <include name="xboxOneIcons" displayName="${lang.xboxOneIcons}"/>
     </subset>
-    <subset name="controller" tinyScreen="false" displayName="${category.interface} • ${lang.controller}">
+    <subset name="controller" tinyScreen="false" displayName="${menu240p.label6}">
         <include name="stick" displayName="${lang.stick}"/>
         <include name="player" displayName="${lang.player}"/>
         <include name="gamepad" displayName="${lang.gamepad}"/>
@@ -112,7 +125,7 @@ by Helmic.-->
         <include name="ps4" displayName="${lang.ps4}"/>
         <include name="ps5" displayName="${lang.ps5}"/>
     </subset>
-    <subset name="controller" tinyScreen="true" ifSubset="tiny:crt" displayName="${category.interface} • ${lang.controller}">
+    <subset name="controller" tinyScreen="true" ifSubset="tiny:crt" displayName="${menu240p.label6}">
         <include name="stick" displayName="${lang.stick}"/>
         <include name="player" displayName="${lang.player}"/>
         <include name="gamepad" displayName="${lang.gamepad}"/>
@@ -127,14 +140,14 @@ by Helmic.-->
         <include name="ps4" displayName="${lang.ps4}"/>
         <include name="ps5" displayName="${lang.ps5}"/>
     </subset>
-    <subset name="helpFont" displayName="${category.interface} • ${lang.helpFont}">
+    <subset name="helpFont" displayName="${menu240p.label7}">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="regular" displayName="${lang.regular}"/>
         <include name="regularBold" displayName="${lang.regularBold}"/>
         <include name="condensed" displayName="${lang.condensed}"/>
         <include name="condensedBold" displayName="${lang.condensedBold}"/>
     </subset>
-     <subset name="colorset" tinyScreen="false" displayName="${category.interface} • ${lang.colorset}">
+     <subset name="colorset" tinyScreen="false" displayName="${menu240p.label8}">
         <include name="cobalt" displayName="${lang.cobalt}">./_inc/colors/cobalt.xml</include>
         <include name="smoke" displayName="${lang.smoke}">./_inc/colors/smoke.xml</include>
         <include name="mars" displayName="${lang.mars}">./_inc/colors/mars.xml</include>
@@ -143,7 +156,7 @@ by Helmic.-->
         <include name="mandarine" displayName="${lang.mandarine}">./_inc/colors/mandarine.xml</include>
         <include name="candy" displayName="${lang.candy}">./_inc/colors/candy.xml</include>
     </subset>
-      <subset name="colorset" tinyScreen="true" displayName="${category.interface} • ${lang.colorset}">
+      <subset name="colorset" tinyScreen="true" displayName="${menu240p.label8}">
         <include name="mars" ifSubset="tiny:handheld" displayName="${lang.mars}">./_inc/colors/mars.xml</include>
         <include name="cobalt" displayName="${lang.cobalt}">./_inc/colors/cobalt.xml</include>
         <include name="smoke" displayName="${lang.smoke}">./_inc/colors/smoke.xml</include>
@@ -153,10 +166,10 @@ by Helmic.-->
         <include name="mandarine" displayName="${lang.mandarine}">./_inc/colors/mandarine.xml</include>
         <include name="candy" displayName="${lang.candy}">./_inc/colors/candy.xml</include>
     </subset>
-    <subset name="spacer 03" displayName=" ">
+    <subset name="spacer 03" displayName="${menu240p.label4}">
 		<include name=" "/>
     </subset>
-     <subset name="carousel" displayName="${category.carousel} • ${lang.carousel}">
+     <subset name="carousel" displayName="${menu240p.label9}">
         <include tinyScreen="false" name="legacy" displayName="${lang.legacy}"/>
         <include tinyScreen="true" ifSubset="tiny:crt" name="legacy" displayName="${lang.legacy}"/>
         <include name="bottom" displayName="${lang.bottom}"/>
@@ -164,50 +177,50 @@ by Helmic.-->
         <include name="wheel" displayName="${lang.wheel}"/>
         <include tinyScreen="true" name="legacy" displayName="${lang.legacy}"/>
     </subset>
-     <subset name="carouselVerticalCount" displayName="${category.carousel} • ${lang.carouselVerticalCount}" ifSubset="carousel:vertical">
+     <subset name="carouselVerticalCount" displayName="${menu240p.label10}" ifSubset="carousel:vertical">
         <include name="5"/>
         <include name="3"/>
     </subset>
-     <subset name="carouselWheelSpacing" displayName="${category.carousel} • ${lang.carouselWheelSpacing}" ifSubset="carousel:wheel">
+     <subset name="carouselWheelSpacing" displayName="${menu240p.label11}" ifSubset="carousel:wheel">
         <include name="thin" displayName="${lang.thin}"/>
         <include name="ultraThin" displayName="${lang.ultraThin}"/>
         <include name="medium" displayName="${lang.medium}"/>
        <include name="large" displayName="${lang.large}"/>
     </subset>
-	<subset name="carouselAnime" displayName="${category.carousel} • ${lang.carouselAnime}">
+	<subset name="carouselAnime" displayName="${menu240p.label12}">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-    <subset name="spacer 04" displayName=" ">
+    <subset name="spacer 04" displayName="${menu240p.label4}">
 		<include name=" "/>
     </subset>
-     <subset name="mode" displayName="${category.frames} • ${lang.mode}">
+     <subset name="mode" displayName="${menu240p.label13}">
         <include name="plain" displayName="${lang.plain}"/>
         <include name="transparent" displayName="${lang.transparent}"/>
         <include name="translucent" displayName="${lang.translucent}"/>
     </subset>
-     <subset name="texture" displayName="${category.frames} • ${lang.texture}">
+     <subset name="texture" displayName="${menu240p.label14}">
         <include name="texturePlain" displayName="${lang.texturePlain}">./_inc/variables/texturePlain.xml</include>
         <include name="textureDot" displayName="${lang.textureDot}">./_inc/variables/textureDot.xml</include>
     </subset>
-    <subset name="spacer 05" displayName=" " ifSubset="swapBySystem:no">
+    <subset name="spacer 05" displayName="${menu240p.label4}" ifSubset="swapBySystem:no">
 		<include name=" "/>
     </subset>
-    <subset name="randomVideosSaturation" displayName="${category.randomVideos} • ${lang.randomVideosSaturation}" ifSubset="swapBySystem:no">
+    <subset name="randomVideosSaturation" displayName="${menu240p.label15}" ifSubset="swapBySystem:no">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="0%">./_inc/cutShader.xml</include>
         <include name="25%">./_inc/cutShader.xml</include>
         <include name="50%">./_inc/cutShader.xml</include>
         <include name="75%">./_inc/cutShader.xml</include>
 	</subset>
-    <subset name="randomVideosSaturation" displayName="* ${category.randomVideos} • ${lang.randomVideosSaturation}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="randomVideosSaturation" displayName="${menu240p.label16}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="0%">./_inc/cutShader.xml</include>
         <include name="25%">./_inc/cutShader.xml</include>
         <include name="50%">./_inc/cutShader.xml</include>
         <include name="75%">./_inc/cutShader.xml</include>
 	</subset>
-	<subset name="randomVideos" displayName="${category.randomVideos} • ${lang.randomVideos}" ifSubset="swapBySystem:no">
+	<subset name="randomVideos" displayName="${menu240p.label17}" ifSubset="swapBySystem:no">
         <include name="inFrame" displayName="${lang.inFrame}"/>
         <include name="onWall" displayName="${lang.onWall}"/>
         <include name="asPaint" displayName="${lang.asPaint}"/>
@@ -215,7 +228,7 @@ by Helmic.-->
         <include name="onlyAudio" displayName="${lang.onlyAudio}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-	<subset name="randomVideos" displayName="* ${category.randomVideos} • ${lang.randomVideos}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+	<subset name="randomVideos" displayName="${menu240p.label18}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="inFrame" displayName="${lang.inFrame}"/>
         <include name="onWall" displayName="${lang.onWall}"/>
         <include name="asPaint" displayName="${lang.asPaint}"/>
@@ -224,26 +237,26 @@ by Helmic.-->
         <include name="no" displayName="${lang.no}"/>
     </subset>
 	<include tinyScreen="false">./_inc/random${bypass.shader}.xml</include>
-    <subset name="randomVideosAudio" displayName="${category.randomVideos} • ${lang.randomVideosAudio}" ifSubset="swapBySystem:no,randomVideos:asPaint|inFrame|onWall|fullScreen">
+    <subset name="randomVideosAudio" displayName="${menu240p.label19}" ifSubset="swapBySystem:no,randomVideos:asPaint|inFrame|onWall|fullScreen">
         <include name="off" displayName="${lang.off}"/>
         <include name="on" displayName="${lang.on}"/>
 	</subset>
-    <subset name="randomVideosAudio" displayName="* ${category.randomVideos} • ${lang.randomVideosAudio}" ifSubset="swapBySystem:yes,randomVideos:asPaint|inFrame|onWall|fullScreen" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="randomVideosAudio" displayName="${menu240p.label20}" ifSubset="swapBySystem:yes,randomVideos:asPaint|inFrame|onWall|fullScreen" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="off" displayName="${lang.off}"/>
         <include name="on" displayName="${lang.on}"/>
 	</subset>
-    <subset name="spacer 06" displayName=" ">
+    <subset name="spacer 06" displayName="${menu240p.label4}">
 		<include name=" "/>
     </subset>
-    <subset name="bands" displayName="${category.wall} • ${lang.bands}" ifSubset="swapBySystem:no">
+    <subset name="bands" displayName="${menu240p.label21}" ifSubset="swapBySystem:no">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
 	</subset>
-    <subset name="bands" displayName="* ${category.wall} • ${lang.bands}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="bands" displayName="${menu240p.label22}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
 	</subset>
-    <subset name="backgroundFx" displayName="${category.wall} • ${lang.backgroundFx}">
+    <subset name="backgroundFx" displayName="${menu240p.label23}">
         <include name="flat" displayName="${lang.flat}"/>
         <include name="scanlines" displayName="${lang.scanlines}"/>
         <include name="scanlinesFine" displayName="${lang.scanlinesFine}"/>
@@ -252,23 +265,23 @@ by Helmic.-->
         <include name="crt" displayName="${lang.crt}"/>
         <include name="phosphore" displayName="${lang.phosphore}"/>
 	</subset>
-    <subset name="paintSystem" displayName="${category.wall} • ${lang.paintSystem}" ifSubset="swapBySystem:no">
+    <subset name="paintSystem" displayName="${menu240p.label24}" ifSubset="swapBySystem:no">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
 	</subset>
-    <subset name="paintSystem" displayName="* ${category.wall} • ${lang.paintSystem}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="paintSystem" displayName="${menu240p.label25}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
 	</subset>
-    <subset name="animePaint" displayName="${category.wall} • ${lang.animePaint}" ifSubset="paintSystem:yes,swapBySystem:no">
+    <subset name="animePaint" displayName="${menu240p.label26}" ifSubset="paintSystem:yes,swapBySystem:no">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
 	</subset>
-    <subset name="animePaint" displayName="${category.wall} • ${lang.animePaint}" ifSubset="paintSystem:yes,swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="animePaint" displayName="${menu240p.label26}" ifSubset="paintSystem:yes,swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
 	</subset>
-    <subset name="paintSystemForce" displayName="${category.wall} • ${lang.paintSystemForce}" ifSubset="paintSystem:yes,swapBySystem:no">
+    <subset name="paintSystemForce" displayName="${menu240p.label27}" ifSubset="paintSystem:yes,swapBySystem:no">
         <include name="mediumPaint" displayName="${lang.mediumPaint}"/>
         <include name="softPaint" displayName="${lang.softPaint}"/>
         <include name="darkPaint" displayName="${lang.darkPaint}"/>
@@ -276,7 +289,7 @@ by Helmic.-->
         <include name="paintFull" displayName="${lang.paintFull}"/>
         <include name="vividPaint" displayName="${lang.vividPaint}"/>
 	</subset>
-    <subset name="paintSystemForce" displayName="* ${category.wall} • ${lang.paintSystemForce}" ifSubset="paintSystem:yes,swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="paintSystemForce" displayName="${menu240p.label28}" ifSubset="paintSystem:yes,swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="mediumPaint" displayName="${lang.mediumPaint}"/>
         <include name="softPaint" displayName="${lang.softPaint}"/>
         <include name="darkPaint" displayName="${lang.darkPaint}"/>
@@ -284,104 +297,104 @@ by Helmic.-->
         <include name="paintFull" displayName="${lang.paintFull}"/>
         <include name="vividPaint" displayName="${lang.vividPaint}"/>
 	</subset>
-    <subset name="paintSystemSaturation" displayName="${category.wall} • ${lang.paintSystemSaturation}" ifSubset="paintSystem:yes,swapBySystem:no">
+    <subset name="paintSystemSaturation" displayName="${menu240p.label29}" ifSubset="paintSystem:yes,swapBySystem:no">
         <include name="0%"/>
         <include name="25%"/>
         <include name="50%"/>
         <include name="75%"/>
         <include name="auto" displayName="${lang.auto}"/>
 	</subset>
-    <subset name="paintSystemSaturation" displayName="* ${category.wall} • ${lang.paintSystemSaturation}" ifSubset="paintSystem:yes,swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="paintSystemSaturation" displayName="${menu240p.label30}" ifSubset="paintSystem:yes,swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="0%"/>
         <include name="25%"/>
         <include name="50%"/>
         <include name="75%"/>
         <include name="auto" displayName="${lang.auto}"/>
 	</subset>
-    <subset name="spacer 07" displayName=" ">
+    <subset name="spacer 07" displayName="${menu240p.label4}">
 		<include name=" "/>
     </subset>
-    <subset name="extendedInfos" tinyScreen="false" displayName="${category.various} • ${lang.extendedInfos}" ifSubset="swapBySystem:no">
+    <subset name="extendedInfos" tinyScreen="false" displayName="${menu240p.label31}" ifSubset="swapBySystem:no">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-    <subset name="extendedInfos" tinyScreen="false" displayName="* ${category.various} • ${lang.extendedInfos}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="extendedInfos" tinyScreen="false" displayName="${menu240p.label32}" ifSubset="swapBySystem:yes" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-    <subset name="extendedInfos" tinyScreen="true" ifSubset="tiny:crt" displayName="${category.various} • ${lang.extendedInfos}">
+    <subset name="extendedInfos" tinyScreen="true" ifSubset="tiny:crt" displayName="${menu240p.label31}">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-    <subset name="infosFont" displayName="${category.various} • ${lang.infosFont}">
+    <subset name="infosFont" displayName="${menu240p.label33}">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="regular" displayName="${lang.regular}"/>
         <include name="regularBold" displayName="${lang.regularBold}"/>
         <include name="condensed" displayName="${lang.condensed}"/>
         <include name="condensedBold" displayName="${lang.condensedBold}"/>
     </subset>
-    <subset name="neogeo" displayName="${category.various} • ${lang.neogeo}">
+    <subset name="neogeo" displayName="${menu240p.label34}">
         <include name="aes"/>
         <include name="mvs"/>
     </subset>
-    <subset name="customHelp" tinyScreen="false" displayName="${category.various} • ${lang.customHelp}">
+    <subset name="customHelp" tinyScreen="false" displayName="${menu240p.label35}">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}">./_inc/customHelp.xml</include>
     </subset>
-    <subset name="customHelp" tinyScreen="true" ifSubset="tiny:crt" displayName="${category.various} • ${lang.customHelp}">
+    <subset name="customHelp" tinyScreen="true" ifSubset="tiny:crt" displayName="${menu240p.label35}">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}">./_inc/customHelp.xml</include>
     </subset>
-    <subset name="spacerG 00" displayName=" " appliesTo=" ">
+    <subset name="spacerG 00" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-    <subset name="allowSystemCustom" displayName="${lang.allowSystemCustom}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="allowSystemCustom" displayName="${menu240p.label36}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-    <subset name="allowFadeAnim" displayName="${lang.allowFadeAnim}" ifSubset="paintSystem:yes,animePaint:yes" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="allowFadeAnim" displayName="${menu240p.label37}" ifSubset="paintSystem:yes,animePaint:yes" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-	<subset name="allowIllustrationsCustom" tinyScreen="false" displayName="${lang.allowIllustrationsCustom}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
-        <include name="no" displayName="${lang.no}"/>
-        <include name="yes" displayName="${lang.yes}"/>
-        <include if="${cross.hexa} == 'installed'" name="hexa" displayName="${lang.hexa}"/>
-    </subset>
-	<subset name="allowIllustrationsCustom" tinyScreen="true" ifSubset="tiny:crt" displayName="${lang.allowIllustrationsCustom}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
+	<subset name="allowIllustrationsCustom" tinyScreen="false" displayName="${menu240p.label38}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
         <include if="${cross.hexa} == 'installed'" name="hexa" displayName="${lang.hexa}"/>
     </subset>
-	<subset name="randomIllustrations" tinyScreen="false" ifSubset="allowIllustrationsCustom:yes" displayName="${lang.randomIllustrations}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
+	<subset name="allowIllustrationsCustom" tinyScreen="true" ifSubset="tiny:crt" displayName="${menu240p.label38}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
+        <include name="no" displayName="${lang.no}"/>
+        <include name="yes" displayName="${lang.yes}"/>
+        <include if="${cross.hexa} == 'installed'" name="hexa" displayName="${lang.hexa}"/>
+    </subset>
+	<subset name="randomIllustrations" tinyScreen="false" ifSubset="allowIllustrationsCustom:yes" displayName="${menu240p.label39}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
         <include name="fanart" displayName="${lang.fanart}"/>
         <include name="thumbnail" displayName="${lang.thumbnail}"/>
         <include name="marquee" displayName="${lang.marquee}"/>
         <include name="noIllustrations" displayName="${lang.noIllustrations}"/>
     </subset>
- 	<subset name="randomIllustrations" tinyScreen="true" ifSubset="tiny:crt,allowIllustrationsCustom:yes" displayName="${lang.randomIllustrations}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
+ 	<subset name="randomIllustrations" tinyScreen="true" ifSubset="tiny:crt,allowIllustrationsCustom:yes" displayName="${menu240p.label39}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
         <include name="fanart" displayName="${lang.fanart}"/>
         <include name="thumbnail" displayName="${lang.thumbnail}"/>
         <include name="marquee" displayName="${lang.marquee}"/>
         <include name="noIllustrations" displayName="${lang.noIllustrations}"/>
     </subset>
-    <subset name="allowSystemVideoCustom" displayName="${lang.allowSystemVideoCustom}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="allowSystemVideoCustom" displayName="${menu240p.label40}" appliesTo="system,basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-    <subset name="spacerG 01" displayName=" " appliesTo=" ">
+    <subset name="spacerG 01" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-    <subset name="paintGamelist" displayName="${lang.paintGamelist}" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="paintGamelist" displayName="${menu240p.label41}" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.fanart}"/>
         <include name="custom" displayName="${lang.custom}"/>
 	</subset>
-    <subset name="animePaintGamelist" displayName="${category.wall} • ${lang.animePaintGamelist}" ifSubset="paintGamelist:yes|custom" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="animePaintGamelist" displayName="${menu240p.label42}" ifSubset="paintGamelist:yes|custom" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
 	</subset>
-     <subset name="paintGamelistForce" displayName="${lang.paintGamelistForce}" ifSubset="paintGamelist:yes|custom" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+     <subset name="paintGamelistForce" displayName="${menu240p.label43}" ifSubset="paintGamelist:yes|custom" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="darkPaint" displayName="${lang.darkPaint}"/>
         <include name="fadedPaint" displayName="${lang.fadedPaint}"/>
         <include name="paintFull" displayName="${lang.paintFull}"/>
@@ -389,60 +402,60 @@ by Helmic.-->
         <include name="mediumPaint" displayName="${lang.mediumPaint}"/>
         <include name="softPaint" displayName="${lang.softPaint}"/>
 	</subset>
-    <subset name="paintGamelistSaturation" displayName="${lang.paintGamelistSaturation}" ifSubset="paintGamelist:yes|custom" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+    <subset name="paintGamelistSaturation" displayName="${menu240p.label44}" ifSubset="paintGamelist:yes|custom" appliesTo="basic,detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="0%"/>
         <include name="25%"/>
         <include name="50%"/>
         <include name="75%"/>
         <include name="auto" displayName="${lang.auto}"/>
 	</subset>
-    <subset name="spacerG 02" displayName=" " appliesTo=" ">
+    <subset name="spacerG 02" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-     <subset name="gamelistFrames" tinyScreen="false" displayName="${lang.gamelistFrames}" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+     <subset name="gamelistFrames" tinyScreen="false" displayName="${menu240p.label45}" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
         <include name="fullScreen" displayName="${lang.fullScreen}"/>
     </subset>
-     <subset name="gamelistFrames" tinyScreen="true" displayName="${lang.gamelistFrames}" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+     <subset name="gamelistFrames" tinyScreen="true" displayName="${menu240p.label45}" appliesTo="basic,detailed,grid,gamecarousel,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="fullScreen" ifSubset="tiny:handheld" displayName="${lang.fullScreen}"/>
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
         <include name="fullScreen" ifSubset="tiny:crt" displayName="${lang.fullScreen}"/>
     </subset>
-     <subset name="centerGamelistLogos" tinyScreen="false" displayName="${lang.centerGamelistLogos}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
+     <subset name="centerGamelistLogos" tinyScreen="false" displayName="${menu240p.label46}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
     </subset>
-     <subset name="centerGamelistLogos" tinyScreen="true" displayName="${lang.centerGamelistLogos}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
+     <subset name="centerGamelistLogos" tinyScreen="true" displayName="${menu240p.label46}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library">
         <include name="yes" ifSubset="tiny:handheld" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" ifSubset="tiny:crt" displayName="${lang.yes}"/>
     </subset>
-     <subset name="freeFanart" ifSubset="gamelistFrames:fullScreen,mode:transparent|translucent,paintGamelist:yes" displayName="${lang.freeFanart}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+     <subset name="freeFanart" ifSubset="gamelistFrames:fullScreen,mode:transparent|translucent,paintGamelist:yes" displayName="${menu240p.label47}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
     </subset>
-    <subset name="spacerG 03" displayName=" " appliesTo=" ">
+    <subset name="spacerG 03" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-     <subset name="mdVideos" displayName="${lang.mdVideos}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
+     <subset name="mdVideos" displayName="${menu240p.label48}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-	<subset name="mdVideosAudio" displayName="${lang.mdVideosAudio}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow" ifSubset="mdVideos:yes">
+	<subset name="mdVideosAudio" displayName="${menu240p.label49}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel,library,bigList,handheldGrid,handheldCoverFlow" ifSubset="mdVideos:yes">
         <include name="on" displayName="${lang.on}"/>
         <include name="off" displayName="${lang.off}"/>
     </subset>
 	<include tinyScreen="false">./_inc/md${bypass.shader}.xml</include>
-     <subset name="mdCenter" displayName="${lang.mdCenter}" appliesTo="detailed,grid,gamecarousel">
+     <subset name="mdCenter" displayName="${menu240p.label50}" appliesTo="detailed,grid,gamecarousel">
         <include name="no" displayName="${lang.no}"/>
         <include name="yes" displayName="${lang.yes}"/>
     </subset>
-    <subset name="spacerG 04" displayName=" " appliesTo=" ">
+    <subset name="spacerG 04" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-    <subset name="dateFormat" displayName="${lang.dateFormat}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+    <subset name="dateFormat" displayName="${menu240p.label51}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="dmys" displayName="${lang.dmys}"/>
         <include name="dmyp" displayName="${lang.dmyp}"/>
         <include name="dmyt" displayName="${lang.dmyt}"/>
@@ -454,14 +467,14 @@ by Helmic.-->
         <include name="ymdt" displayName="${lang.ymdt}"/>
         <include name="onlyYear" displayName="${lang.onlyYear}"/>
     </subset>
-    <subset name="metadatasFont" displayName="${lang.metadatasFont}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+    <subset name="metadatasFont" displayName="${menu240p.label52}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="regular" displayName="${lang.regular}"/>
         <include name="regularBold" displayName="${lang.regularBold}"/>
         <include name="condensed" displayName="${lang.condensed}"/>
         <include name="condensedBold" displayName="${lang.condensedBold}"/>
     </subset>
-    <subset name="metadatasFontSize" displayName="${lang.metadatasFontSize}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+    <subset name="metadatasFontSize" displayName="${menu240p.label53}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="0.010"/>
         <include name="0.011"/>
@@ -480,29 +493,29 @@ by Helmic.-->
         <include name="0.024"/>
         <include name="0.025"/>
     </subset>
-    <subset name="iconPlayers" displayName="${lang.iconPlayers}" tinyScreen="false" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+    <subset name="iconPlayers" displayName="${menu240p.label54}" tinyScreen="false" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="gamepad" tinyScreen="true" displayName="${lang.playersGamepad}"/>
         <include name="no" displayName="${lang.no}"/>
         <include name="player" displayName="${lang.playersPlayer}"/>
         <include name="gamepad" tinyScreen="false" displayName="${lang.playersGamepad}"/>
     </subset>
-    <subset name="iconPlayers" displayName="${lang.iconPlayers}" tinyScreen="true" ifSubset="tiny:crt" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+    <subset name="iconPlayers" displayName="${menu240p.label54}" tinyScreen="true" ifSubset="tiny:crt" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="gamepad" tinyScreen="true" displayName="${lang.playersGamepad}"/>
         <include name="no" displayName="${lang.no}"/>
         <include name="player" displayName="${lang.playersPlayer}"/>
         <include name="gamepad" tinyScreen="false" displayName="${lang.playersGamepad}"/>
     </subset>
-    <subset name="spacerG 05" displayName=" " appliesTo=" ">
+    <subset name="spacerG 05" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-    <subset name="descriptionFont" displayName="${lang.descriptionFont}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+    <subset name="descriptionFont" displayName="${menu240p.label55}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="regular" displayName="${lang.regular}"/>
         <include name="regularBold" displayName="${lang.regularBold}"/>
         <include name="condensed" displayName="${lang.condensed}"/>
         <include name="condensedBold" displayName="${lang.condensedBold}"/>
     </subset>
-    <subset name="descriptionFontSize" displayName="${lang.descriptionFontSize}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
+    <subset name="descriptionFontSize" displayName="${menu240p.label56}" appliesTo="detailed,grid,gamecarousel,bigGrid,boxCarousel">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="0.016"/>
         <include name="0.017"/>
@@ -522,17 +535,17 @@ by Helmic.-->
         <include name="0.031"/>
         <include name="0.032"/>
     </subset>
-    <subset name="spacerG 06" displayName=" " appliesTo=" ">
+    <subset name="spacerG 06" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-    <subset name="gamelistFont" displayName="${lang.gamelistFont}" appliesTo="basic,detailed,library">
+    <subset name="gamelistFont" displayName="${menu240p.label57}" appliesTo="basic,detailed,library">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="regular" displayName="${lang.regular}"/>
         <include name="regularBold" displayName="${lang.regularBold}"/>
         <include name="condensed" displayName="${lang.condensed}"/>
         <include name="condensedBold" displayName="${lang.condensedBold}"/>
     </subset>
-    <subset name="gamelistFontSize" displayName="${lang.gamelistFontSize}" appliesTo="basic,detailed,library">
+    <subset name="gamelistFontSize" displayName="${menu240p.label58}" appliesTo="basic,detailed,library">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="0.022"/>
         <include name="0.023"/>
@@ -554,7 +567,7 @@ by Helmic.-->
         <include name="0.039"/>
         <include name="0.040"/>
     </subset>
-    <subset name="gamelistLines" displayName="${lang.gamelistLines}" appliesTo="basic,detailed,library">
+    <subset name="gamelistLines" displayName="${menu240p.label59}" appliesTo="basic,detailed,library">
         <include name="auto" displayName="${lang.auto}"/>
         <include name="9"/>
         <include name="11"/>
@@ -565,14 +578,14 @@ by Helmic.-->
         <include name="21"/>
         <include name="23"/>
     </subset>
-    <subset name="textlistExtraColor" displayName="${lang.textlistExtraColor}" appliesTo="basic,detailed,library">
+    <subset name="textlistExtraColor" displayName="${menu240p.label60}" appliesTo="basic,detailed,library">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
-    <subset name="spacerG 08" displayName=" " appliesTo=" ">
+    <subset name="spacerG 08" displayName="${menu240p.label4}" appliesTo=" ">
 		<include name=" "/>
     </subset>
-     <subset name="bigGamecarousel" displayName="${lang.bigGamecarousel}" appliesTo="gamecarousel">
+     <subset name="bigGamecarousel" displayName="${menu240p.label61}" appliesTo="gamecarousel">
         <include name="yes" displayName="${lang.yes}"/>
         <include name="no" displayName="${lang.no}"/>
     </subset>
@@ -602,4 +615,7 @@ by Helmic.-->
 
 	<!--themes specifics properties-->
 	<include>./_inc/specifics/${system.theme}.xml</include>
+
+	<!-- Native 240p CRT layout, including already-created custom views. -->
+	<include if="${crt240pEnabled} == 1">./240p-320x240.xml</include>
 </theme>
