@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <theme>
 	<formatVersion>7</formatVersion>
 	<view name="grid">
@@ -464,7 +464,7 @@
 			</storyboard>
  		</control>
 	</view>
-	<!--grid free up space handheld crt-->
+	<!--grid free up space handheld 240p-->
 	<view name="grid" tinyScreen="true" ifSubset="tiny:crt,gamelistFrames:fullScreen,mode:transparent|translucent,paintGamelist:yes,freeFanart:yes">
 		<text name="md_name">
 			<pos>0.48 0.5</pos>
@@ -1322,7 +1322,7 @@
 			</storyboard>
  		</control>
 	</customView>
-	<!--big grid full screen frame handheld crt-->
+	<!--big grid full screen frame handheld 240p-->
 	<customView name="bigGrid" tinyScreen="true" inherits="grid" displayName="${lang.bigGrid}" ifSubset="tiny:crt,gamelistFrames:fullScreen">
 		<text name="md_name" ifSubset="gamelistFrames:fullScreen,mode:transparent|translucent,paintGamelist:yes,freeFanart:yes">
 			<pos>0.39 0.6</pos>

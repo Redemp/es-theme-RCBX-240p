@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- English 240p captions; other languages and normal-resolution captions retain upstream text. -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <menu240p.label1>${lang.regionChoice}</menu240p.label1>
+    <menu240p.label2>${category.music} • ${lang.music}</menu240p.label2>
+    <menu240p.label3>${lang.swapBySystem}</menu240p.label3>
+    <menu240p.label4> </menu240p.label4>
+    <menu240p.label5>${category.interface} • ${lang.helpIcons}</menu240p.label5>
+    <menu240p.label6>${category.interface} • ${lang.controller}</menu240p.label6>
+    <menu240p.label7>${category.interface} • ${lang.helpFont}</menu240p.label7>
+    <menu240p.label8>${category.interface} • ${lang.colorset}</menu240p.label8>
+    <menu240p.label9>${category.carousel} • ${lang.carousel}</menu240p.label9>
+    <menu240p.label10>${category.carousel} • ${lang.carouselVerticalCount}</menu240p.label10>
+    <menu240p.label11>${category.carousel} • ${lang.carouselWheelSpacing}</menu240p.label11>
+    <menu240p.label12>${category.carousel} • ${lang.carouselAnime}</menu240p.label12>
+    <menu240p.label13>${category.frames} • ${lang.mode}</menu240p.label13>
+    <menu240p.label14>${category.frames} • ${lang.texture}</menu240p.label14>
+    <menu240p.label15>${category.randomVideos} • ${lang.randomVideosSaturation}</menu240p.label15>
+    <menu240p.label16>* ${category.randomVideos} • ${lang.randomVideosSaturation}</menu240p.label16>
+    <menu240p.label17>${category.randomVideos} • ${lang.randomVideos}</menu240p.label17>
+    <menu240p.label18>* ${category.randomVideos} • ${lang.randomVideos}</menu240p.label18>
+    <menu240p.label19>${category.randomVideos} • ${lang.randomVideosAudio}</menu240p.label19>
+    <menu240p.label20>* ${category.randomVideos} • ${lang.randomVideosAudio}</menu240p.label20>
+    <menu240p.label21>${category.wall} • ${lang.bands}</menu240p.label21>
+    <menu240p.label22>* ${category.wall} • ${lang.bands}</menu240p.label22>
+    <menu240p.label23>${category.wall} • ${lang.backgroundFx}</menu240p.label23>
+    <menu240p.label24>${category.wall} • ${lang.paintSystem}</menu240p.label24>
+    <menu240p.label25>* ${category.wall} • ${lang.paintSystem}</menu240p.label25>
+    <menu240p.label26>${category.wall} • ${lang.animePaint}</menu240p.label26>
+    <menu240p.label27>${category.wall} • ${lang.paintSystemForce}</menu240p.label27>
+    <menu240p.label28>* ${category.wall} • ${lang.paintSystemForce}</menu240p.label28>
+    <menu240p.label29>${category.wall} • ${lang.paintSystemSaturation}</menu240p.label29>
+    <menu240p.label30>* ${category.wall} • ${lang.paintSystemSaturation}</menu240p.label30>
+    <menu240p.label31>${category.various} • ${lang.extendedInfos}</menu240p.label31>
+    <menu240p.label32>* ${category.various} • ${lang.extendedInfos}</menu240p.label32>
+    <menu240p.label33>${category.various} • ${lang.infosFont}</menu240p.label33>
+    <menu240p.label34>${category.various} • ${lang.neogeo}</menu240p.label34>
+    <menu240p.label35>${category.various} • ${lang.customHelp}</menu240p.label35>
+    <menu240p.label36>${lang.allowSystemCustom}</menu240p.label36>
+    <menu240p.label37>${lang.allowFadeAnim}</menu240p.label37>
+    <menu240p.label38>${lang.allowIllustrationsCustom}</menu240p.label38>
+    <menu240p.label39>${lang.randomIllustrations}</menu240p.label39>
+    <menu240p.label40>${lang.allowSystemVideoCustom}</menu240p.label40>
+    <menu240p.label41>${lang.paintGamelist}</menu240p.label41>
+    <menu240p.label42>${category.wall} • ${lang.animePaintGamelist}</menu240p.label42>
+    <menu240p.label43>${lang.paintGamelistForce}</menu240p.label43>
+    <menu240p.label44>${lang.paintGamelistSaturation}</menu240p.label44>
+    <menu240p.label45>${lang.gamelistFrames}</menu240p.label45>
+    <menu240p.label46>${lang.centerGamelistLogos}</menu240p.label46>
+    <menu240p.label47>${lang.freeFanart}</menu240p.label47>
+    <menu240p.label48>${lang.mdVideos}</menu240p.label48>
+    <menu240p.label49>${lang.mdVideosAudio}</menu240p.label49>
+    <menu240p.label50>${lang.mdCenter}</menu240p.label50>
+    <menu240p.label51>${lang.dateFormat}</menu240p.label51>
+    <menu240p.label52>${lang.metadatasFont}</menu240p.label52>
+    <menu240p.label53>${lang.metadatasFontSize}</menu240p.label53>
+    <menu240p.label54>${lang.iconPlayers}</menu240p.label54>
+    <menu240p.label55>${lang.descriptionFont}</menu240p.label55>
+    <menu240p.label56>${lang.descriptionFontSize}</menu240p.label56>
+    <menu240p.label57>${lang.gamelistFont}</menu240p.label57>
+    <menu240p.label58>${lang.gamelistFontSize}</menu240p.label58>
+    <menu240p.label59>${lang.gamelistLines}</menu240p.label59>
+    <menu240p.label60>${lang.textlistExtraColor}</menu240p.label60>
+    <menu240p.label61>${lang.bigGamecarousel}</menu240p.label61>
+    <menu240p.label62>${category.interface} • ${lang.frameColorset}</menu240p.label62>
+  </variables>
+  <variables if="${crt240pEnabled} == 1">
+    <menu240p.label4>-</menu240p.label4>
+  </variables>
+  <variables if="${crt240pEnabled} == 1" lang="en">
+    <menu240p.label1>Region override</menu240p.label1>
+    <menu240p.label2>Music</menu240p.label2>
+    <menu240p.label3>Per-system styling</menu240p.label3>
+    <menu240p.label5>Help icons</menu240p.label5>
+    <menu240p.label6>Controller icon</menu240p.label6>
+    <menu240p.label7>Help font</menu240p.label7>
+    <menu240p.label8>Interface colors</menu240p.label8>
+    <menu240p.label9>Carousel type</menu240p.label9>
+    <menu240p.label10>Vertical logos</menu240p.label10>
+    <menu240p.label11>Wheel spacing</menu240p.label11>
+    <menu240p.label12>Animate logos</menu240p.label12>
+    <menu240p.label13>Frame style</menu240p.label13>
+    <menu240p.label14>Frame texture</menu240p.label14>
+    <menu240p.label15>Video saturation</menu240p.label15>
+    <menu240p.label16>* Video saturation</menu240p.label16>
+    <menu240p.label17>Random videos</menu240p.label17>
+    <menu240p.label18>* Random videos</menu240p.label18>
+    <menu240p.label19>Video audio</menu240p.label19>
+    <menu240p.label20>* Video audio</menu240p.label20>
+    <menu240p.label21>Background bands</menu240p.label21>
+    <menu240p.label22>* Background bands</menu240p.label22>
+    <menu240p.label23>Background FX</menu240p.label23>
+    <menu240p.label24>System background</menu240p.label24>
+    <menu240p.label25>* System background</menu240p.label25>
+    <menu240p.label26>Animate background</menu240p.label26>
+    <menu240p.label27>System intensity</menu240p.label27>
+    <menu240p.label28>* System intensity</menu240p.label28>
+    <menu240p.label29>System saturation</menu240p.label29>
+    <menu240p.label30>* System saturation</menu240p.label30>
+    <menu240p.label31>Extended info</menu240p.label31>
+    <menu240p.label32>* Extended info</menu240p.label32>
+    <menu240p.label33>Info font</menu240p.label33>
+    <menu240p.label34>Neo Geo version</menu240p.label34>
+    <menu240p.label35>Customization help</menu240p.label35>
+    <menu240p.label36>Custom system art</menu240p.label36>
+    <menu240p.label37>Fade system art</menu240p.label37>
+    <menu240p.label38>Custom illustrations</menu240p.label38>
+    <menu240p.label39>Fallback illustrations</menu240p.label39>
+    <menu240p.label40>Custom system video</menu240p.label40>
+    <menu240p.label41>Gamelist background</menu240p.label41>
+    <menu240p.label42>Animate game art</menu240p.label42>
+    <menu240p.label43>Gamelist intensity</menu240p.label43>
+    <menu240p.label44>Gamelist saturation</menu240p.label44>
+    <menu240p.label45>Gamelist frames</menu240p.label45>
+    <menu240p.label46>Center logos</menu240p.label46>
+    <menu240p.label47>Fanart space</menu240p.label47>
+    <menu240p.label48>Game videos</menu240p.label48>
+    <menu240p.label49>Game video audio</menu240p.label49>
+    <menu240p.label50>Center game media</menu240p.label50>
+    <menu240p.label51>Date format</menu240p.label51>
+    <menu240p.label52>Metadata font</menu240p.label52>
+    <menu240p.label53>Metadata size</menu240p.label53>
+    <menu240p.label54>Player icons</menu240p.label54>
+    <menu240p.label55>Description font</menu240p.label55>
+    <menu240p.label56>Description size</menu240p.label56>
+    <menu240p.label57>Gamelist font</menu240p.label57>
+    <menu240p.label58>Gamelist size</menu240p.label58>
+    <menu240p.label59>Gamelist lines</menu240p.label59>
+    <menu240p.label60>Extra text color</menu240p.label60>
+    <menu240p.label61>Large game carousel</menu240p.label61>
+    <menu240p.label62>Color whole UI</menu240p.label62>
+    <lang.bigGrid>Big grid</lang.bigGrid>
+    <lang.boxCarousel>Covers</lang.boxCarousel>
+    <lang.library>Library</lang.library>
+    <lang.bigList>Big list</lang.bigList>
+    <lang.handheldGrid>HH grid</lang.handheldGrid>
+    <lang.handheldCoverFlow>HH flow</lang.handheldCoverFlow>
+  </variables>
+</theme>

@@ -1,0 +1,2219 @@
+{
+  "sourceRepository": "https://github.com/fabricecaruso/es-theme-carbon",
+  "stockArchiveCommit": "01490373475d1622e3fe90505cf294c0ad885976",
+  "standardArtPreservesSource": true,
+  "private240pChanges": "Empty-margin crops, bounded fitting, optional light backing; original shapes and colors preserved",
+  "logos": [
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "aarch",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aarch-w.svg",
+      "standardSha256": "62b6025585a205444b3aee3f8201ba82ecb54c7e52aa2d60ff14c7fc7c6b9fe6",
+      "catalogName": "aarch",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        802.028015,
+        169.334
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/aarch.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/aarch.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/aarch.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "aleck64",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aleck64.png",
+      "standardSha256": "1d94e2c7c9590ee7efc23f39f6c97ce11c9597c49e7c457fb0e1c484d85c4675",
+      "catalogName": "aleck64",
+      "aliasOf": null,
+      "crop": [
+        13,
+        11,
+        653,
+        253
+      ],
+      "intrinsicSize": [
+        640,
+        242
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/aleck64.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/aleck64.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "amazon",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/amazon.svg",
+      "standardSha256": "e89c922fd815f59e77beb34d9c7bc76e6252c26b3e5dcbea1a259854100e9d54",
+      "catalogName": "amazon",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2090,
+        560.299988
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/amazon.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/amazon.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/amazon.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "apogee",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/apogee.svg",
+      "standardSha256": "b79c16eb17fde6e03beac1f740655efc9e1d0cedf20eb735d501557f66f62768",
+      "catalogName": "apogee",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        31.3124802,
+        600.0,
+        236.3299878
+      ],
+      "intrinsicSize": [
+        600,
+        236.3299878
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/apogee.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/apogee.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/apogee.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "apogeesoftware",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/apogeesoftware.png",
+      "standardSha256": "19e7a5a5890c55f44d345d6f2dc3c7c221c60b0fc0d2be6dad55fe143285db29",
+      "catalogName": "apogeesoftware",
+      "aliasOf": null,
+      "crop": [
+        3,
+        0,
+        576,
+        300
+      ],
+      "intrinsicSize": [
+        573,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/apogeesoftware.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/apogeesoftware.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "appleios",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/appleios.svg",
+      "standardSha256": "ebb73cea1be3669646453de4703748fc3b3285ac5e83a4c8e41bb2a4521012c6",
+      "catalogName": "appleios",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        682.666687,
+        352.266663
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/appleios.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/appleios.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/appleios.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "auto-runandgun",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-runandgun.png",
+      "standardSha256": "25d715fde09cb8eeab1a1087c5c3742c8f76b6fbd5c4a176fa8683bc7f5dfcbc",
+      "catalogName": "auto-runandgun",
+      "aliasOf": null,
+      "crop": [
+        95,
+        19,
+        941,
+        512
+      ],
+      "intrinsicSize": [
+        846,
+        493
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/auto-runandgun.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/auto-runandgun.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "auto-spinner",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-spinner.png",
+      "standardSha256": "430b412b943e2a2c6b9609b01bee190beb280e6aed40ed5cf683436a978f4025",
+      "catalogName": "auto-spinner",
+      "aliasOf": null,
+      "crop": [
+        26,
+        4,
+        676,
+        169
+      ],
+      "intrinsicSize": [
+        650,
+        165
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/auto-spinner.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/auto-spinner.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "auto-trackball",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-trackball.png",
+      "standardSha256": "ae3ce04a7049f0180aa45f3f95ba445722e55246e484eea8ffa1921c293b5e96",
+      "catalogName": "auto-trackball",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        1350,
+        299
+      ],
+      "intrinsicSize": [
+        1350,
+        299
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/auto-trackball.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/auto-trackball.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "bennugd",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/bennugd.svg",
+      "standardSha256": "790239fd96d3fdf133223ca717eedb476f216c94cd3b10569081a84b8eee8859",
+      "catalogName": "Bennu Game Development",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2000,
+        2000
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/bennugd.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/bennugd.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/bennugd.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "bstone",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/bstone.png",
+      "standardSha256": "28d37d09df59f4045a2df6d1281c466808ac318aad9cd282bbd84da1a1860917",
+      "catalogName": "Blake Stone",
+      "aliasOf": null,
+      "crop": [
+        13,
+        6,
+        590,
+        79
+      ],
+      "intrinsicSize": [
+        577,
+        73
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/bstone.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/bstone.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "cassettevision",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cassettevision-w.svg",
+      "standardSha256": "048a77878ba49ff4b385e7f0a1b04d426d7de10e82edcdcd27fca3692eacdf7d",
+      "catalogName": "Cassette Vision",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2558.48901,
+        462.493988
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/cassettevision.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/cassettevision.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/cassettevision.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "cgenie",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cgenie.svg",
+      "standardSha256": "0e2bb658052cf71a5c1f96fd25788199840b73bed37775f8e8e3c3256042ce06",
+      "catalogName": "Colour Genie",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0.0,
+        39.229998800000004,
+        600.0,
+        220.54999719999998
+      ],
+      "intrinsicSize": [
+        600,
+        220.54999719999998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/cgenie.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/cgenie.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/cgenie.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "commanderx16",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/commanderX16-w.svg",
+      "standardSha256": "c4ab479086800491633eb69525f6cfb6b63d9c13a6095246c01c9cade96c6b85",
+      "catalogName": "Commander X16",
+      "aliasOf": null,
+      "crop": [
+        9.220987332866928,
+        6.494072027036767,
+        191.67500681576638,
+        25.643062754719764
+      ],
+      "intrinsicSize": [
+        724.440916196,
+        96.918655096
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/commanderx16.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/commanderx16.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/commanderx16.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "darkforces",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/darkforces.png",
+      "standardSha256": "c1116222988b679b913aaff2fbf5b6f1a87e2385099ef8b12ab80d718df1cbbd",
+      "catalogName": "darkforces",
+      "aliasOf": null,
+      "crop": [
+        4,
+        82,
+        797,
+        305
+      ],
+      "intrinsicSize": [
+        793,
+        223
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/darkforces.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/darkforces.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "dice",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dice-w.svg",
+      "standardSha256": "e6ce068fa4e9e445e0755a84747b20e5dcd48a3de0256ed9ca7afea8ce377ca6",
+      "catalogName": "DICE",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        640,
+        213.332993
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/dice.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/dice.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/dice.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "dxx-rebirth",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dxx-rebirth.svg",
+      "standardSha256": "53211626b7adc3a57e1c546263a8ababf4049ccccdaa1765ad49e8fe91f714f4",
+      "catalogName": "DXX Rebirth",
+      "aliasOf": null,
+      "crop": [
+        21.158457643460714,
+        38.53272439789525,
+        605.9981224130369,
+        108.81051975226033
+      ],
+      "intrinsicSize": [
+        605.998146716,
+        108.810524116
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/dxx-rebirth.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/dxx-rebirth.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/dxx-rebirth.svg",
+      "contrastBacking": true
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "dynavision",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dynavision.svg",
+      "standardSha256": "bf62b0bc52870b6f22b85da1e050f80d10e238e22e5453ac582c864b4e00c584",
+      "catalogName": "dynavision",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        900,
+        87
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/dynavision.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/dynavision.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/dynavision.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "eagames",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/eagames.svg",
+      "standardSha256": "d4cf220b50bb11b4f80ae4cfc3f7f3998c82fb6df385f87dd52aa6a49cda3579",
+      "catalogName": "eagames",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000,
+        1000.00098
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/eagames.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/eagames.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/eagames.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "epic",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/epic.svg",
+      "standardSha256": "f1abaacefc74a624aa6d257ed7261cc545bceee9810af064ebf3a4221b3b6488",
+      "catalogName": "epic",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        647.166992,
+        750.97699
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/epic.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/epic.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/epic.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "etlegacy",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/etlegacy.png",
+      "standardSha256": "a02a62d39adcff3aa4bfad60b70d2c90fcbfed026de461a3712895320d1f5749",
+      "catalogName": "Wolfenstein - Enemy Territory",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0,
+        0,
+        511,
+        182
+      ],
+      "intrinsicSize": [
+        511,
+        182
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/etlegacy.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/etlegacy.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "exl100",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/exl100.svg",
+      "standardSha256": "2e6632b13265eed08a7c54673ca15c1194dc7cfaf455070cf73d5d4bcb7bc448",
+      "catalogName": "exl100",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        20.8336117,
+        600.0,
+        247.96641929999998
+      ],
+      "intrinsicSize": [
+        600,
+        247.96641929999998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/exl100.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/exl100.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/exl100.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "fallout1-ce",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fallout1-ce.svg",
+      "standardSha256": "f499dfba6024467ae6913ddeec8905f3d6a424514b28dbd2cb266e086c57ba03",
+      "catalogName": "Fallout Community Edition",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        33.129801199999996,
+        699.055688,
+        314.28019680000006
+      ],
+      "intrinsicSize": [
+        699.055688,
+        314.28019680000006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/fallout1-ce.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/fallout1-ce.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/fallout1-ce.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "fallout2-ce",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fallout2-ce.svg",
+      "standardSha256": "208c1305e753f18f09242fba8747dc71eb3b08f571b9de7061f98465108a2b72",
+      "catalogName": "Fallout 2 Community Edition",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        20.699999199999997,
+        700.0,
+        340.59683880000006
+      ],
+      "intrinsicSize": [
+        700,
+        340.59683880000006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/fallout2-ce.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/fallout2-ce.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/fallout2-ce.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "freejdme",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/freejdme.svg",
+      "standardSha256": "c521705feed2373fc1933e1fca7a05a3d8d5e3db713b682845f7b23c37ff3f92",
+      "catalogName": "freejdme",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1337,
+        720
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/freejdme.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/freejdme.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/freejdme.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "gamegearh",
+      "extension": ".png",
+      "source": "es-theme-RCBX-master/_inc/logo/ggh.png",
+      "standardSha256": "e761cb1df0eb12a3d52f8eb4eed460d579ea23a66e9b7db485685d02a9a58ca8",
+      "catalogName": "gamegearh",
+      "aliasOf": "ggh",
+      "crop": null,
+      "intrinsicSize": [
+        886,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/gamegearh.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/gamegearh.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "gb-msu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gb-msu.svg",
+      "standardSha256": "deff8c5de554a01a00e94436b5deda03a65cf14767488c9122e77548f213436c",
+      "catalogName": "gb-msu",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3747.53003,
+        512.794006
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/gb-msu.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/gb-msu.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/gb-msu.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "gbahack",
+      "extension": ".png",
+      "source": "es-theme-RCBX-master/_inc/logo/gbah.png",
+      "standardSha256": "c86d3119385aeeeb6f08890ec8d9c11b371e138efff7a5d0b5909999d5c50652",
+      "catalogName": "gbahack",
+      "aliasOf": "gbah",
+      "crop": null,
+      "intrinsicSize": [
+        631,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/gbahack.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/gbahack.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "gog",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gog-w.svg",
+      "standardSha256": "4f25f0de420a498482412b93dd7c1e5e3ebe6d1c1269ddbd4ff71a971149ad39",
+      "catalogName": "gog",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        75.3860016,
+        91.9850006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/gog.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/gog.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/gog.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "heroic",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/heroic.png",
+      "standardSha256": "d81485864a5da35f68d4283d024ee419ce811a35e0a596857a7612f037248f96",
+      "catalogName": "heroic",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        512,
+        156
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/heroic.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/heroic.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "ibmpc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ibmpc.svg",
+      "standardSha256": "a3c71b5b0345036090912ff9e5f93bd8b99971329ccb254f5fe3f498c62d8b4f",
+      "catalogName": "ibmpc",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        619,
+        274
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/ibmpc.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/ibmpc.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/ibmpc.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "internet",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/internet.svg",
+      "standardSha256": "4d117b9b9c43b8c986c7f866f27f9689178b24b5d9e83c0e7c333cdda7b4665a",
+      "catalogName": "internet",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1038,
+        333
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/internet.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/internet.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/internet.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "iqueplayer",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/iqueplayer.svg",
+      "standardSha256": "f18a64cbd58f340ea287a6ff1b8f55de91155bc7a6475db84330efb7fe4e9f3e",
+      "catalogName": "iqueplayer",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        768,
+        337
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/iqueplayer.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/iqueplayer.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/iqueplayer.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "jupace",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/jupace.svg",
+      "standardSha256": "3d25647e18e25339fa886343e287b9c1e59e0b6e4b2d3e1eb47c0387acc8afe4",
+      "catalogName": "jupace",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        44.2,
+        600.0,
+        211.60000000000002
+      ],
+      "intrinsicSize": [
+        600,
+        211.60000000000002
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/jupace.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/jupace.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/jupace.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "konamigq",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konamigq.svg",
+      "standardSha256": "8680098ed9372b1cf47179b0cfec92764da8a51acff1dcd427dfd80651272931",
+      "catalogName": "Konami GQ",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        322.5,
+        160
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/konamigq.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/konamigq.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/konamigq.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "konamigv",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konamigv.svg",
+      "standardSha256": "256292f420b88ae9b1b094a04ad4bd17ce179902be073de461aebe50f55cf712",
+      "catalogName": "Konami GV",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        308.399994,
+        160
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/konamigv.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/konamigv.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/konamigv.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "lindbergh",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/lindbergh-w.svg",
+      "standardSha256": "5c1f9a195c5a19af1795b46bf45d3d1bfb38ccade47449e7c6cd6e7344e5b9ea",
+      "catalogName": "Sega Lindbergh",
+      "aliasOf": null,
+      "crop": [
+        2.444764599999999,
+        43.4099783,
+        1064.9147953999998,
+        153.1500367
+      ],
+      "intrinsicSize": [
+        1064.9147953999998,
+        153.1500367
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/lindbergh.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/lindbergh.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/lindbergh.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "linux",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/linux.png",
+      "standardSha256": "61b2512ce28337746f109cc370f6ef85a25a31ae1328557d58e35901c04963b9",
+      "catalogName": "linux",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        16,
+        17,
+        2973,
+        940
+      ],
+      "intrinsicSize": [
+        2957,
+        923
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/linux.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/linux.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "makecode",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/makecode.svg",
+      "standardSha256": "da15c1319f0b5a7e42ff5df24879e1145e03583d7ab331d86faaadeb7d59a24b",
+      "catalogName": "makecode",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        800,
+        233
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/makecode.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/makecode.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/makecode.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "mikrosha",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mikrosha.svg",
+      "standardSha256": "211069ab6d9e9b32bd2335ab8e6a5f499a4e61bd257c57dbce1bf67b34c1674a",
+      "catalogName": "mikrosha",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        81.1974976,
+        600.0,
+        137.6224914
+      ],
+      "intrinsicSize": [
+        600,
+        137.6224914
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/mikrosha.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/mikrosha.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/mikrosha.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "msxlaserdisk",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/msxlaserdisk-w.svg",
+      "standardSha256": "bd61fa62adec32e1f50382b86ed6d1d2f113b9aefc7fed349e4deea2301ba1b6",
+      "catalogName": "msxlaserdisk",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        442.773987,
+        213.768005
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/msxlaserdisk.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/msxlaserdisk.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/msxlaserdisk.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "namco11",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco11.svg",
+      "standardSha256": "fb4be496bd8e8098088cecd15f01b1032daa1d0c56c766dae42df7cb3636068a",
+      "catalogName": "Namco System 11",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        5.7215159,
+        41.5022491,
+        922.8385101,
+        79.16063589999999
+      ],
+      "intrinsicSize": [
+        922.8385101,
+        79.16063589999999
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/namco11.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/namco11.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/namco11.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "namco12",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco12.svg",
+      "standardSha256": "767ceb52b5cb9db29a617ade113d258bf0c45bebc9040f3889becf5d7d60e843",
+      "catalogName": "Namco System 12",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        5.616716233881055,
+        41.397448316880286,
+        939.9401014593559,
+        79.3702375209318
+      ],
+      "intrinsicSize": [
+        939.940077716,
+        79.370235516
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/namco12.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/namco12.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/namco12.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "namco3xx",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco3xx.png",
+      "standardSha256": "ab67398eef926e6d56483a6fa761909d1c8720c0b9f48049fe5d1e47416c11b5",
+      "catalogName": "Namco 3xx",
+      "aliasOf": null,
+      "crop": [
+        13,
+        8,
+        965,
+        248
+      ],
+      "intrinsicSize": [
+        952,
+        240
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/namco3xx.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/namco3xx.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "neocdz",
+      "extension": ".png",
+      "source": "es-theme-RCBX-master/_inc/logo/neogeocd.png",
+      "standardSha256": "8456553104c30a052d70b8c36d51385b6100237f8a2f473ec60fe0dbe91dacf3",
+      "catalogName": "neocdz",
+      "aliasOf": "neogeocd",
+      "crop": null,
+      "intrinsicSize": [
+        1115,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/neocdz.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/neocdz.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "nesj",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nesj.svg",
+      "standardSha256": "cede3d66979a0da7ca3a8e1ba2046ba6fd98f23cfe22f87ed4549deb51085007",
+      "catalogName": "nesj",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        984,
+        177
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/nesj.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/nesj.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/nesj.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "o2em",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/o2em.svg",
+      "standardSha256": "4c7e2eaab555421ac7e5c3a224dcc983c1425746a6025798b73d61206f7ceed4",
+      "catalogName": "o2em",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        553,
+        235
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/o2em.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/o2em.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/o2em.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "opengoal",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/opengoal.png",
+      "standardSha256": "b65162fe10ddce2108258ef4cd02f1080623e61f4d1f1a1354fb6e2b02b6db28",
+      "catalogName": "OpenGOAL",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1450,
+        291
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/opengoal.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/opengoal.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "p2000t",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/p2000t.svg",
+      "standardSha256": "3f4c9829127d5c125b0c23da83ad1d3ec279e65b52eb8e1a60eba37405e4e1a3",
+      "catalogName": "p2000t",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        624,
+        358
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/p2000t.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/p2000t.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/p2000t.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "palm",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/palm.svg",
+      "standardSha256": "7f50323c5935c4b5e821e3c75db1ebb3a1fc28c341d11b7b7f000014cfa96ad4",
+      "catalogName": "palm",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        26.482187513000003,
+        26.483198413,
+        566.878661674,
+        566.8786277739999
+      ],
+      "intrinsicSize": [
+        566.878661674,
+        566.8786277739999
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/palm.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/palm.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/palm.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "pc60",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pc60-w.svg",
+      "standardSha256": "00cfbb8d6820f435ce87c8f0f4af8c6cfb33ab08db475e6aa7cfe1874c0ec92c",
+      "catalogName": "PC-6000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2557.69409,
+        945.101013
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/pc60.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/pc60.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/pc60.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "pcenginecd",
+      "extension": ".png",
+      "source": "es-theme-RCBX-master/_inc/logo/pce-cd.png",
+      "standardSha256": "80a6073b8ee62b54589be9053dedf7da2becbc90c2c4f716c433a2b34367201a",
+      "catalogName": "pcenginecd",
+      "aliasOf": "pce-cd",
+      "crop": null,
+      "intrinsicSize": [
+        902,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/pcenginecd.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/pcenginecd.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "pcw",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pcw-w.svg",
+      "standardSha256": "4b3aaca8625f8b7a5c05903edcbe39952eb34069883b7d4a0b079a25c8199bbe",
+      "catalogName": "Amstrad PCW",
+      "aliasOf": null,
+      "crop": [
+        -1.0000130061495085,
+        3.2281599582632716,
+        37.98186278772971,
+        11.832840041736729
+      ],
+      "intrinsicSize": [
+        379.783304064,
+        118.317395664
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/pcw.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/pcw.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/pcw.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "pdark",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pdark.png",
+      "standardSha256": "8ada1d6ed14418b20aa649650ff992684ab9ebc310d55aaf4ac7e6117392e0e3",
+      "catalogName": "pdark",
+      "aliasOf": null,
+      "crop": [
+        6,
+        36,
+        1862,
+        590
+      ],
+      "intrinsicSize": [
+        1856,
+        554
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/pdark.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/pdark.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "pecom64",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pecom64.svg",
+      "standardSha256": "8e5b0bfbfcbfca6b9a6406122d1a065046fb8013b683e1602222bd25d94f0753",
+      "catalogName": "pecom64",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        36.1999962,
+        58.2400009,
+        521.1000647999999,
+        172.5300001
+      ],
+      "intrinsicSize": [
+        521.1000647999999,
+        172.5300001
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/pecom64.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/pecom64.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/pecom64.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "pegasus",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pegasus.png",
+      "standardSha256": "80e86952c489a69612e3a6f546646c03780f4453a8f42923d828b1a14adef6a0",
+      "catalogName": "pegasus",
+      "aliasOf": null,
+      "crop": [
+        29,
+        32,
+        571,
+        267
+      ],
+      "intrinsicSize": [
+        542,
+        235
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/pegasus.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/pegasus.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "plus4",
+      "extension": ".png",
+      "source": "es-theme-RCBX-master/_inc/logo/cplus4.png",
+      "standardSha256": "a31ca8c23b470fe7dcff9d72f2ab8bafdd673d1661d5cb0fa4f14c8d82cdada8",
+      "catalogName": "plus4",
+      "aliasOf": "cplus4",
+      "crop": null,
+      "intrinsicSize": [
+        1308,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/plus4.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/plus4.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "powerbomberman",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/powerbomberman.png",
+      "standardSha256": "c6d4c4b20490ea6fc47a3dbe02b786118bd6e86135914db45eaf2b5ade2b422e",
+      "catalogName": "powerbomberman",
+      "aliasOf": null,
+      "crop": [
+        2,
+        15,
+        279,
+        153
+      ],
+      "intrinsicSize": [
+        277,
+        138
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/powerbomberman.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/powerbomberman.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "projectarcade",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/projectarcade.png",
+      "standardSha256": "788b73c20823291efb0c33cdf244368b26e486b83495161d6b6ca9cab9052532",
+      "catalogName": "projectarcade",
+      "aliasOf": null,
+      "crop": [
+        23,
+        56,
+        477,
+        144
+      ],
+      "intrinsicSize": [
+        454,
+        88
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/projectarcade.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/projectarcade.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "rawthrills",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/rawthrills.png",
+      "standardSha256": "5ace2a8160474be85cad36829e1d4545c437c5ab1d0ad6a756ff5384822c9101",
+      "catalogName": "Raw Thrills",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        569
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/rawthrills.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/rawthrills.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "recordings",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/recordings-w.svg",
+      "standardSha256": "002c17bdc8dc97e00001ef4142dc5a93b73985a698c11dce0901029340a0de2d",
+      "catalogName": "Recordings",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        315.062012,
+        162.906006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/recordings.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/recordings.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/recordings.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "retrobat_old",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/retrobat_old.svg",
+      "standardSha256": "dc630b8f0b4cc5464984cceb9b2c818de96e206c8519079bb2cf3ee7d484ef89",
+      "catalogName": "retrobat_old",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        731.291626,
+        239.99527
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/retrobat_old.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/retrobat_old.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/retrobat_old.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "segaclassics",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/segaclassics.svg",
+      "standardSha256": "a61dfb0084429a8666a7898748d1bb5eaa4b17fa0b6914f5d515da2ceafc37cb",
+      "catalogName": "segaclassics",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/segaclassics.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/segaclassics.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/segaclassics.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "segasystem32",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/segasystem32.svg",
+      "standardSha256": "b6f766cc00a8dc2845af8eb85617c26aec0557baa4292501fe383a3b7a120eaf",
+      "catalogName": "segasystem32",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        833,
+        436
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/segasystem32.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/segasystem32.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/segasystem32.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "seibu",
+      "extension": ".png",
+      "source": "es-theme-RCBX-master/_inc/logo/seibukaihatsu.png",
+      "standardSha256": "4424050b9e4979c044e4587aab8d097a51e3b0971b48c59b84834a06c9f51805",
+      "catalogName": "seibu",
+      "aliasOf": "seibukaihatsu",
+      "crop": null,
+      "intrinsicSize": [
+        628,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/seibu.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/seibu.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "singe",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/singe.svg",
+      "standardSha256": "7ab71792d633f6602f6d97713401bf5447673f02e32ac00db0159931e4d645a6",
+      "catalogName": "Singe",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1412.28601,
+        545.138977
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/singe.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/singe.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/singe.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "soh",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/soh-w.png",
+      "standardSha256": "94c0a2d208df60519c3a3cd9d26f99f07059b290fcca4a83521dac1ceddb9da2",
+      "catalogName": "soh",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        512,
+        179
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/soh.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/soh.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "sonic-mania",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sonic-mania.svg",
+      "standardSha256": "e100b4a7e91dad5f20b609423ad45b37842f3dc1a2b22ead6d8ef4ffc0f1bf0f",
+      "catalogName": "Sonic Mania",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        360,
+        216
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/sonic-mania.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/sonic-mania.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/sonic-mania.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "sonic3-air",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sonic3-air.png",
+      "standardSha256": "bed47f3a1da675c44403b278573be9d11366586ff545d469dd723f1e8aa2367a",
+      "catalogName": "Sonic 3 A.I.R.",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        465,
+        204
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/sonic3-air.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/sonic3-air.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "spinner",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/spinner.png",
+      "standardSha256": "38b014b526c8fec5817a0d9cf2fb55ebcb20c96e05a0991393927518a7685180",
+      "catalogName": "spinner",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1047,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/spinner.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/spinner.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "starship",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/starship.png",
+      "standardSha256": "23a7c15ff7c464dab6dd48fe9a7517a8bc4769b3e01a556c6199ef248120d982",
+      "catalogName": "starship",
+      "aliasOf": null,
+      "crop": [
+        62,
+        18,
+        3560,
+        1158
+      ],
+      "intrinsicSize": [
+        3498,
+        1140
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/starship.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/starship.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "svc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/svc.svg",
+      "standardSha256": "4c540f941c22ba29150f3af6b4a084e3f4db3a4ed1581087fbad1f5d0bdb820c",
+      "catalogName": "svc",
+      "aliasOf": null,
+      "crop": [
+        51.2794502,
+        0.0,
+        296.14140580000003,
+        175.0
+      ],
+      "intrinsicSize": [
+        296.14140580000003,
+        175
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/svc.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/svc.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/svc.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "switch2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/switch2.svg",
+      "standardSha256": "b50cf293623c1f180ca082becd607d70545e433d3c90826ba627415ceed605a0",
+      "catalogName": "switch2",
+      "aliasOf": null,
+      "crop": [
+        55.5850112,
+        50.263974700000006,
+        400.6532008,
+        356.3876253
+      ],
+      "intrinsicSize": [
+        400.6532008,
+        356.3876253
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/switch2.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/switch2.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/switch2.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "taitofx1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitofx1.svg",
+      "standardSha256": "ddf7c3583545af1d8e97081ef354553eae0670bff63c645c7c446485c1037923",
+      "catalogName": "Taito FX-1",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        2.988787807999973,
+        19.988799808,
+        607.932312384,
+        120.02227838399999
+      ],
+      "intrinsicSize": [
+        607.932312384,
+        120.02227838399999
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/taitofx1.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/taitofx1.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/taitofx1.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "taitognet",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitognet.svg",
+      "standardSha256": "f2f46404e3813ad89a7bcef5e3451eb5645fe17742eefce752e44524d2b80d13",
+      "catalogName": "Taito G-Net",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        1.985600127693537,
+        18.985599122106933,
+        745.8844027135771,
+        122.02867975578417
+      ],
+      "intrinsicSize": [
+        745.884390808,
+        122.02867780799998
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/taitognet.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/taitognet.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/taitognet.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "tecmotps",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tecmotps.svg",
+      "standardSha256": "1e971ab1678f62f9faabddddb6d8cd19d999ee3f6378ffcce1ffc46ed2256a88",
+      "catalogName": "Tecmo TPS",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        2.456993614200016,
+        29.457288554199998,
+        683.7430434818,
+        101.0847510916
+      ],
+      "intrinsicSize": [
+        683.7430434818,
+        101.0847510916
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/tecmotps.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/tecmotps.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/tecmotps.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "trackball",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/trackball.png",
+      "standardSha256": "ae3ce04a7049f0180aa45f3f95ba445722e55246e484eea8ffa1921c293b5e96",
+      "catalogName": "trackball",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        1350,
+        299
+      ],
+      "intrinsicSize": [
+        1350,
+        299
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_inc/logo/trackball.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/trackball.png"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "turrican",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/turrican.svg",
+      "standardSha256": "1f9782e39342dbdc50a5ad1af76acd0c7f8a1372e55ed97e8bc1797e2635b869",
+      "catalogName": "turrican",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1602,
+        369
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/turrican.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/turrican.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/turrican.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "typex",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/typex.svg",
+      "standardSha256": "de836e8c31e1651d6f2623130df2e0ae641780312cf160d71aa5034fddf70456",
+      "catalogName": "typex",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        918.666992,
+        192
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/typex.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/typex.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/typex.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "typex2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/typex2.svg",
+      "standardSha256": "3166979fa28c352f2040f060b5de5443eaf84dc8b56b957105516b5b92d151c4",
+      "catalogName": "typex2",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        918.666992,
+        192
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/typex2.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/typex2.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/typex2.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "vg5k",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vg5k-w.svg",
+      "standardSha256": "8805cedf9660435915c81d85356de931117eea639158b44097e03e335fde4ea9",
+      "catalogName": "vg5k",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        578.104004,
+        161.018997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/vg5k.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/vg5k.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/vg5k.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "vircon32",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vircon32-w.svg",
+      "standardSha256": "18b46cb2193444a23ffb55852892da9d4721ade9180b7d25853cd933def852fc",
+      "catalogName": "vircon32",
+      "aliasOf": null,
+      "crop": [
+        8.442339067999999,
+        9.701662268,
+        300.842372964,
+        80.455134964
+      ],
+      "intrinsicSize": [
+        300.842372964,
+        80.455134964
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/vircon32.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/vircon32.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/vircon32.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "zn1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zn1.svg",
+      "standardSha256": "91ac01789be6d2947e792c589b5c5fdc04e421a6495f6dc8562fe8a84570b900",
+      "catalogName": "Sony ZN-1",
+      "aliasOf": null,
+      "crop": [
+        8.72560050159043,
+        39.52559764235218,
+        486.94881708136705,
+        80.94880521529564
+      ],
+      "intrinsicSize": [
+        486.94880560800004,
+        80.94880330800001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/zn1.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/zn1.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/zn1.svg"
+    },
+    {
+      "theme": "es-theme-RCBX-master",
+      "id": "zn2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zn2.svg",
+      "standardSha256": "ff84046416873f51f673d55ace8fb86b455fab2edb8758c23662504f856e6144",
+      "catalogName": "Sony ZN-2",
+      "aliasOf": null,
+      "crop": [
+        8.59760049240435,
+        39.39759766847509,
+        507.80482320833863,
+        81.20480516304981
+      ],
+      "intrinsicSize": [
+        507.804811608,
+        81.20480330800001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "es-theme-RCBX-master/_rcbxCustom/logos/zn2.svg",
+      "installedPng": "es-theme-RCBX-master/_inc/logo/zn2.png",
+      "installedOptical": "es-theme-RCBX-master/240p-logos/stock/zn2.svg"
+    }
+  ],
+  "metadataAdditions": [
+    {
+      "id": "aarch",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/aarch.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "aleck64",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/aleck64.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "amazon",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/amazon.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "apogee",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/apogee.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "apogeesoftware",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/apogeesoftware.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "appleios",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/appleios.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "auto-runandgun",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/auto-runandgun.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "auto-spinner",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/auto-spinner.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "auto-trackball",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/auto-trackball.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "bennugd",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/bennugd.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2008"
+    },
+    {
+      "id": "bstone",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/bstone.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1993"
+    },
+    {
+      "id": "cassettevision",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/cassettevision.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1981"
+    },
+    {
+      "id": "cgenie",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/cgenie.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1982"
+    },
+    {
+      "id": "commanderx16",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/commanderx16.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2019"
+    },
+    {
+      "id": "darkforces",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/darkforces.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "dice",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/dice.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1972"
+    },
+    {
+      "id": "dxx-rebirth",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/dxx-rebirth.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1998"
+    },
+    {
+      "id": "dynavision",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/dynavision.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "eagames",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/eagames.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "epic",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/epic.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "etlegacy",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/etlegacy.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2010"
+    },
+    {
+      "id": "exl100",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/exl100.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "fallout1-ce",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/fallout1-ce.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1997"
+    },
+    {
+      "id": "fallout2-ce",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/fallout2-ce.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1998"
+    },
+    {
+      "id": "freejdme",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/freejdme.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "gamegearh",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/gamegearh.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "gb-msu",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/gb-msu.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "gbahack",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/gbahack.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "gog",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/gog.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "heroic",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/heroic.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "ibmpc",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/ibmpc.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "internet",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/internet.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "iqueplayer",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/iqueplayer.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "jupace",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/jupace.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "konamigq",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/konamigq.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1995"
+    },
+    {
+      "id": "konamigv",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/konamigv.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1995"
+    },
+    {
+      "id": "lindbergh",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/lindbergh.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2005"
+    },
+    {
+      "id": "linux",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/linux.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "makecode",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/makecode.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "mikrosha",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/mikrosha.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "msxlaserdisk",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/msxlaserdisk.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "namco11",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/namco11.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1994"
+    },
+    {
+      "id": "namco12",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/namco12.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1997"
+    },
+    {
+      "id": "namco3xx",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/namco3xx.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2007"
+    },
+    {
+      "id": "neocdz",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/neocdz.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "nesj",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/nesj.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "o2em",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/o2em.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "opengoal",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/opengoal.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2001"
+    },
+    {
+      "id": "p2000t",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/p2000t.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "palm",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/palm.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "pc60",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/pc60.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1981"
+    },
+    {
+      "id": "pcenginecd",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/pcenginecd.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "pcw",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/pcw.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1985"
+    },
+    {
+      "id": "pdark",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/pdark.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "pecom64",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/pecom64.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "pegasus",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/pegasus.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "plus4",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/plus4.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "powerbomberman",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/powerbomberman.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "projectarcade",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/projectarcade.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "rawthrills",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/rawthrills.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2018"
+    },
+    {
+      "id": "recordings",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/recordings.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "retrobat_old",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/retrobat_old.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "segaclassics",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/segaclassics.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "segasystem32",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/segasystem32.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "seibu",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/seibu.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "singe",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/singe.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1990"
+    },
+    {
+      "id": "soh",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/soh.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "sonic-mania",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/sonic-mania.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2017"
+    },
+    {
+      "id": "sonic3-air",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/sonic3-air.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2019"
+    },
+    {
+      "id": "spinner",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/spinner.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "starship",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/starship.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "svc",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/svc.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "switch2",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/switch2.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "taitofx1",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/taitofx1.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1995"
+    },
+    {
+      "id": "taitognet",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/taitognet.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1998"
+    },
+    {
+      "id": "tecmotps",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/tecmotps.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1997"
+    },
+    {
+      "id": "trackball",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/trackball.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "turrican",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/turrican.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "typex",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/typex.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "typex2",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/typex2.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "vg5k",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/vg5k.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "0"
+    },
+    {
+      "id": "vircon32",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/vircon32.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "2022"
+    },
+    {
+      "id": "zn1",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/zn1.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1995"
+    },
+    {
+      "id": "zn2",
+      "path": "es-theme-RCBX-master/_rcbxCustom/extendedInfos/zn2.xml",
+      "sourceCatalogueCommit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+      "releaseYear": "1997"
+    }
+  ],
+  "metadataSource": {
+    "repository": "https://github.com/batocera-linux/batocera.linux",
+    "commit": "d9ff332b8f39f1a95a4b238c10c1284573b73d60",
+    "commitDate": "2026-12-02T12:14:53Z",
+    "url": "https://raw.githubusercontent.com/batocera-linux/batocera.linux/d9ff332b8f39f1a95a4b238c10c1284573b73d60/package/batocera/emulationstation/batocera-es-system/es_systems.yml",
+    "sha256": "6dd7c9b54c49094d632ccad2fcae622548910be882ddaac7903e12b7252bc259",
+    "retrievedDate": "2026-12-02"
+  }
+}

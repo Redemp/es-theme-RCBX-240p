@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <theme>
 	<formatVersion>7</formatVersion>
 	<view name="system,basic,detailed,grid,gamecarousel">
@@ -9,7 +9,7 @@
 			<path ifSubset="backgroundFx:scanlinesFine">./background/scanlinesFine.jpg</path>
 			<path ifSubset="backgroundFx:scanlinesvertical">./background/scanlinesVertical.jpg</path>
 			<path ifSubset="backgroundFx:scanlinesverticalFine">./background/scanlinesverticalFine.jpg</path>
-			<path ifSubset="backgroundFx:crt">./background/crt.jpg</path>
+			<path ifSubset="backgroundFx:crt">./background/240p.jpg</path>
 			<path ifSubset="backgroundFx:phosphore">./background/phosphore.jpg</path>
 			<size>1 1</size>
 			<tile>true</tile>

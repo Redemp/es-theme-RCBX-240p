@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <custom.year>2001</custom.year>
+    <custom.type>port</custom.type>
+    <desc>OpenGOAL</desc>
+  </variables>
+</theme>

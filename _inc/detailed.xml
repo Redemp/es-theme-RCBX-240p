@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <theme>
 	<formatVersion>7</formatVersion>
 	<view name="detailed">
@@ -429,7 +429,7 @@
 			</storyboard>
  		</control>
 	</view>
-	<!--free up space tiny crt-->
+	<!--free up space tiny 240p-->
 	<view name="detailed" tinyScreen="true" ifSubset="tiny:crt,gamelistFrames:fullScreen,mode:transparent|translucent,paintGamelist:yes,freeFanart:yes">
 		<textlist name="gamelist">
 			<origin>0 0.5</origin>
