@@ -3,7 +3,7 @@
   <formatVersion>7</formatVersion>
   <variables>
     <crt240pEnabled>0</crt240pEnabled>
-    <crt240pEnabled if="${screen.width} == 320 &amp;&amp; ${screen.height} == 240">1</crt240pEnabled>
+    <crt240pEnabled if="(${screen.width} == 320 || ${screen.width} == 321) &amp;&amp; ${screen.height} == 240">1</crt240pEnabled>
     <crt240pEnabled ifSubset="crt240p:on">1</crt240pEnabled>
   </variables>
   <variables>
@@ -12,4 +12,13 @@
     <cross.hexa>missing</cross.hexa>
     <system.releaseYearOrNull>${system.releaseYear} &gt;= '1000' &amp;&amp; ${system.releaseYear} &lt; '3000' ? ${system.releaseYear} : '0'</system.releaseYearOrNull>
   </variables>
+  <subset name="240p-buttons" displayName="240p Buttons" if="${crt240pEnabled} == 1">
+    <include name="auto" displayName="Theme default" />
+    <include name="letters" displayName="Letters" />
+    <include name="xbox" displayName="Xbox" />
+    <include name="psx" displayName="PlayStation" />
+    <include name="position" displayName="Positions" />
+    <include name="6buttons" displayName="6 buttons" />
+    <include name="8buttons" displayName="8 buttons" />
+  </subset>
 </theme>
