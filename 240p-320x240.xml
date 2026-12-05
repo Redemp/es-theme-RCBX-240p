@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- RCBX: native 320x240 240p profile. Loaded last for the compact 240p layout.
-     Safe content: x=16..304, y=12..228. Default: seven larger list rows.
-     Font sizes allow for Batocera's default 1.5x scaling at 240 lines.
-     Larger font settings use fewer rows. Physical 240p validation remains. -->
+<?xml version='1.0' encoding='utf-8'?>
 <theme>
   <formatVersion>7</formatVersion>
   <variables>
@@ -31,12 +27,53 @@
     <crtMenuBodyFont>0.066666667 / ${crtMenuScale}</crtMenuBodyFont>
     <crtMenuSmallFont>0.058333333 / ${crtMenuScale}</crtMenuSmallFont>
     <status240pFont>0.0626 / ${crtFontScale}</status240pFont>
+    <button240pSystemHelpFont>0.05834 / ${crtFontScale}</button240pSystemHelpFont>
+    <button240pSystemHelpFont ifSubset="240p-buttons:6buttons|8buttons">0.0542 / ${crtFontScale}</button240pSystemHelpFont>
+    <button240pA>./240p-buttons/240p-help-a.svg</button240pA>
+    <button240pB>./240p-buttons/240p-help-b.svg</button240pB>
+    <button240pX>./240p-buttons/240p-help-x.svg</button240pX>
+    <button240pY>./240p-buttons/240p-help-y.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:auto,helpIcons:xboxIcons|xboxOneIcons">./240p-buttons/240p-help-b.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:auto,helpIcons:xboxIcons|xboxOneIcons">./240p-buttons/240p-help-a.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:auto,helpIcons:xboxIcons|xboxOneIcons">./240p-buttons/240p-help-y.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:auto,helpIcons:xboxIcons|xboxOneIcons">./240p-buttons/240p-help-x.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:auto,helpIcons:psxIcons">./240p-buttons/240p-help-circle.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:auto,helpIcons:psxIcons">./240p-buttons/240p-help-cross.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:auto,helpIcons:psxIcons">./240p-buttons/240p-help-triangle.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:auto,helpIcons:psxIcons">./240p-buttons/240p-help-square.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:auto,helpIcons:arcadeIcons">./240p-buttons/240p-help-6buttons-east.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:auto,helpIcons:arcadeIcons">./240p-buttons/240p-help-6buttons-south.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:auto,helpIcons:arcadeIcons">./240p-buttons/240p-help-6buttons-north.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:auto,helpIcons:arcadeIcons">./240p-buttons/240p-help-6buttons-west.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:letters">./240p-buttons/240p-help-a.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:letters">./240p-buttons/240p-help-b.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:letters">./240p-buttons/240p-help-x.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:letters">./240p-buttons/240p-help-y.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:xbox">./240p-buttons/240p-help-b.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:xbox">./240p-buttons/240p-help-a.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:xbox">./240p-buttons/240p-help-y.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:xbox">./240p-buttons/240p-help-x.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:psx">./240p-buttons/240p-help-circle.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:psx">./240p-buttons/240p-help-cross.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:psx">./240p-buttons/240p-help-triangle.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:psx">./240p-buttons/240p-help-square.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:position">./240p-buttons/240p-help-position-east.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:position">./240p-buttons/240p-help-position-south.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:position">./240p-buttons/240p-help-position-north.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:position">./240p-buttons/240p-help-position-west.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:6buttons">./240p-buttons/240p-help-6buttons-east.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:6buttons">./240p-buttons/240p-help-6buttons-south.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:6buttons">./240p-buttons/240p-help-6buttons-north.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:6buttons">./240p-buttons/240p-help-6buttons-west.svg</button240pY>
+    <button240pA ifSubset="240p-buttons:8buttons">./240p-buttons/240p-help-8buttons-east.svg</button240pA>
+    <button240pB ifSubset="240p-buttons:8buttons">./240p-buttons/240p-help-8buttons-south.svg</button240pB>
+    <button240pX ifSubset="240p-buttons:8buttons">./240p-buttons/240p-help-8buttons-north.svg</button240pX>
+    <button240pY ifSubset="240p-buttons:8buttons">./240p-buttons/240p-help-8buttons-west.svg</button240pY>
   </variables>
   <variables>
     <crtSystemSmallFont>0.0584 / ${crtFontScale}</crtSystemSmallFont>
   </variables>
   <view name="basic,detailed,video,grid,gamecarousel">
-    <!-- Typed stubs also hide built-in defaults in views the original theme omitted. -->
     <image name="logo,md_image,md_thumbnail,md_marquee" />
     <text name="logoText,md_name,md_description,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime" />
     <datetime name="md_releasedate,md_lastplayed" />
@@ -49,12 +86,6 @@
     <control name="logo,logoText,system_name,console-icon,gamecarouselLogo,gamecarouselLogoText,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_rating,lbl_rating,md_releasedate,md_developer,md_publisher,md_genre,md_players,md_lastplayed,md_playcount,md_gametime,md_gametime_custom,md_marquee,md_thumbnail,md_name,md_flag,ghost_flag,md_manual,md_nomanual,ghost_manual,md_savestate,md_nosavestate,ghost_savestate,md_cheevos,md_notcheevos,ghost_cheevos,md_kidgame,md_notkidgame,ghost_kidgame,md_hidden,ghost_hidden,frame,frame2,gridLineLeft,gridLineRight,gridLineUp,gridLineDown,helpInformations,helpFrame,game-list-background,game-list-background-shadow,game-metadata-background-image-base,game-metadata-background-image-extended,game-metadata-background-shadow-base,game-metadata-background-shadow-extended,playtime-logo,none,description,backgroundx">
       <visible>false</visible>
     </control>
-    <rectangle name="240p-shade" extra="true">
-      <pos>0 0</pos>
-      <size>1 1</size>
-      <color>000000A0</color>
-      <zIndex>10000</zIndex>
-    </rectangle>
     <text name="240p-title" extra="true">
       <text>${system.fullName}</text>
       <pos>0.05 0.1</pos>
@@ -90,10 +121,15 @@
       <textColor>FFFFFF</textColor>
       <iconColor>FFFFFF</iconColor>
       <glowSize>0</glowSize>
-      <iconStart>./240p-help-start.svg</iconStart>
-      <iconSelect>./240p-help-select.svg</iconSelect>
-      <iconA>./240p-help-a.svg</iconA>
-      <iconY>./240p-help-y.svg</iconY>
+      <iconA>${button240pA}</iconA>
+      <iconB>${button240pB}</iconB>
+      <iconX>${button240pX}</iconX>
+      <iconY>${button240pY}</iconY>
+      <iconStart>./240p-buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./240p-buttons/240p-help-select.svg</iconSelect>
+      <iconUpDown>./240p-buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./240p-buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./240p-buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
     </helpsystem>
   </view>
   <customView name="library,bigList,bigGrid,boxCarousel,handheldGrid,handheldCoverFlow">
@@ -101,12 +137,6 @@
     <control name="logo,logoText,system_name,console-icon,gamecarouselLogo,gamecarouselLogoText,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_rating,lbl_rating,md_releasedate,md_developer,md_publisher,md_genre,md_players,md_lastplayed,md_playcount,md_gametime,md_gametime_custom,md_marquee,md_thumbnail,md_name,md_flag,ghost_flag,md_manual,md_nomanual,ghost_manual,md_savestate,md_nosavestate,ghost_savestate,md_cheevos,md_notcheevos,ghost_cheevos,md_kidgame,md_notkidgame,ghost_kidgame,md_hidden,ghost_hidden,frame,frame2,gridLineLeft,gridLineRight,gridLineUp,gridLineDown,helpInformations,helpFrame,game-list-background,game-list-background-shadow,game-metadata-background-image-base,game-metadata-background-image-extended,game-metadata-background-shadow-base,game-metadata-background-shadow-extended,playtime-logo,none,description,backgroundx">
       <visible>false</visible>
     </control>
-    <rectangle name="240p-shade" extra="true">
-      <pos>0 0</pos>
-      <size>1 1</size>
-      <color>000000A0</color>
-      <zIndex>10000</zIndex>
-    </rectangle>
     <text name="240p-title" extra="true">
       <text>${system.fullName}</text>
       <pos>0.05 0.1</pos>
@@ -142,10 +172,15 @@
       <textColor>FFFFFF</textColor>
       <iconColor>FFFFFF</iconColor>
       <glowSize>0</glowSize>
-      <iconStart>./240p-help-start.svg</iconStart>
-      <iconSelect>./240p-help-select.svg</iconSelect>
-      <iconA>./240p-help-a.svg</iconA>
-      <iconY>./240p-help-y.svg</iconY>
+      <iconA>${button240pA}</iconA>
+      <iconB>${button240pB}</iconB>
+      <iconX>${button240pX}</iconX>
+      <iconY>${button240pY}</iconY>
+      <iconStart>./240p-buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./240p-buttons/240p-help-select.svg</iconSelect>
+      <iconUpDown>./240p-buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./240p-buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./240p-buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
     </helpsystem>
   </customView>
   <view name="basic">
@@ -618,7 +653,6 @@
       <size>0.9 0.575</size>
       <origin>0 0</origin>
       <type>horizontal</type>
-      <!-- Custom carousel views scale logoSize against the screen, not the carousel. -->
       <logoSize>0.36 0.383333333</logoSize>
       <logoScale>1.1</logoScale>
       <maxLogoCount>3</maxLogoCount>
@@ -673,15 +707,9 @@
     </text>
   </customView>
   <view name="system">
-    <control name="systemInfoEx,systemInfoGrid,gamesicon,countline,illustration,randomVideo,backCarousel,helpInformations,helpFrame,rcbx,username">
+    <control name="systemInfoEx,systemInfoGrid,gamesicon,countline,illustration,backCarousel,helpInformations,helpFrame,rcbx,username">
       <visible>false</visible>
     </control>
-    <rectangle name="240p-shade" extra="true">
-      <pos>0 0</pos>
-      <size>1 1</size>
-      <color>00000080</color>
-      <zIndex>10000</zIndex>
-    </rectangle>
     <text name="240p-title" extra="true">
       <text>${system.fullName}</text>
       <pos>0.05 0.1</pos>
@@ -774,14 +802,19 @@
       <pos>0.05 0.916666667</pos>
       <origin>0 0.5</origin>
       <fontPath>:/ubuntu_condensed.ttf</fontPath>
-      <fontSize>${crtHelpFont}</fontSize>
+      <fontSize>${button240pSystemHelpFont}</fontSize>
       <textColor>FFFFFF</textColor>
       <iconColor>FFFFFF</iconColor>
       <glowSize>0</glowSize>
-      <iconStart>./240p-help-start.svg</iconStart>
-      <iconSelect>./240p-help-select.svg</iconSelect>
-      <iconA>./240p-help-a.svg</iconA>
-      <iconY>./240p-help-y.svg</iconY>
+      <iconA>${button240pA}</iconA>
+      <iconB>${button240pB}</iconB>
+      <iconX>${button240pX}</iconX>
+      <iconY>${button240pY}</iconY>
+      <iconStart>./240p-buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./240p-buttons/240p-help-select.svg</iconSelect>
+      <iconUpDown>./240p-buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./240p-buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./240p-buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
     </helpsystem>
     <image name="logo">
       <scale>1</scale>
@@ -992,4 +1025,32 @@
       <zIndex>10030</zIndex>
     </networkIcon>
   </customView>
+  <view name="menu">
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHelpFont}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <glowSize>0</glowSize>
+      <iconA>${button240pA}</iconA>
+      <iconB>${button240pB}</iconB>
+      <iconX>${button240pX}</iconX>
+      <iconY>${button240pY}</iconY>
+      <iconStart>./240p-buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./240p-buttons/240p-help-select.svg</iconSelect>
+      <iconUpDown>./240p-buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./240p-buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./240p-buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+  </view>
+  <view name="system">
+    <video name="randomVideo" extra="true" ifSubset="randomVideos:no">
+      <path>none</path>
+      <default>none</default>
+      <visible>false</visible>
+      <audio>false</audio>
+    </video>
+  </view>
 </theme>
